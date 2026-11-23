@@ -1,134 +1,14 @@
 Out Tonight: NYC culture picks for the next 7 days
-Updated Thu Nov 19 2026, 1:45pm New York time. All times America/New_York.
+Updated Mon Nov 23 2026, 4:50pm New York time. All times America/New_York.
 Format: day | time | title | venue | cost | link. Full data: events.json
-
-## Thursday Nov 19
-11:00am | Grwm @ New Inc | New Museum | https://www.newmuseum.org/event/11-19-2026/
-1:00pm | Exhibition Talk | "Siena: The Art of Bronze: A Conservator's Perspective" | The Frick Collection | https://www.frick.org/calendar
-1:30pm | You can just build things [with hardware] | New York, NY | Free | https://luma.com/openai-ycjbt-hardware
-4:00pm | Jim Henson Exhibition Guided Tours | Museum of the Moving Image | https://movingimage.org/event/30518/2026-11-19/
-4:00pm | To the Lost Worlds – Uncovering the Secrets of the Guiana Shield | The Explorers Club | https://www.explorers.org/calendar-of-events/to-the-lost-worlds-uncovering-the-secrets-of-the-guiana-shield/
-4:30pm | Two Minds, One Garment — Amani × Kudriya | DOORS NYC | Free | https://luma.com/od0j39f9
-5:00pm | Docent Tour: Lefor-Openo and Postwar France | Poster House | Free | https://posterhouse.org/event/docent-tour-lefor-openo-and-postwar-france-2/
-5:00pm | MoMI LAB Public Tours | Museum of the Moving Image | https://movingimage.org/event/momi-lab-public-tours/2026-11-19/
-5:00pm | Sketch Night | The Frick Collection | https://www.frick.org/calendar
-5:30pm | Impressions: Potato Printing | Carved and Pressed with Margrethe Aanestad | Scandinavia House | https://www.scandinaviahouse.org/event/impressions-potato-printing-carved-and-pressed-with-margrethe-aanestad/
-6:00pm | Comedy Mob Presents: The Lineup | New York Comedy Club | Free | https://newyorkcomedyclub.com/events/comedy-mob-presents-the-lineup-2026-11-19180000
-6:30pm | Preserving Indigenous Music: Listening Session & Conversation with Justis Brokenrope and Sky Hopinka | Poster House | Free | https://posterhouse.org/event/preserving-indigenous-music-listening-session-conversation-with-justis-brokenrope-and-sky-hopinka/
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:30pm | A Chopin Tribute with Per Tengstrand | Scandinavia House | https://www.scandinaviahouse.org/event/a-chopin-tribute-with-per-tengstrand/
-7:30pm | BFA Trio CD Release | Greenwich House Music School | $20 – $25 | https://greenwichhouse.org/event/bfa-trio-cd-release/
-7:30pm | Jared Waters, Alingon Mitra, Sam Evans | New York Comedy Club Upper West Side | Free | https://newyorkcomedyclub.com/events/jared-waters-alingon-mitra-sam-evans
-7:30pm | Judah Friedlander, Alingon Mitra, Jared Waters, Sam Evans | New York Comedy Club Upper West Side | Free | https://newyorkcomedyclub.com/events/judah-friedlander-alingon-mitra-jared-waters-sam-evans
-7:30pm | The Bell House Stand Up Showcase | The Bell House | https://www.ticketmaster.com/the-bell-house-stand-up-showcase-brooklyn-new-york-11-19-2026/event/3000655D4E017633
-7:30pm | Tristan & Yseult | St. Ann's Warehouse | https://stannswarehouse.org/show/tristan-yseult-21/
-8:00pm | Harry Potter And The Goblet of Fire Entirely From Memory | Littlefield | https://littlefieldnyc.com/event/
-8:00pm | Tosca | Metropolitan Opera | https://www.metopera.org/calendar/
-9:30pm | Meg Stalter | The Bell House | https://www.ticketmaster.com/meg-stalter-brooklyn-new-york-11-19-2026/event/30006572D46D92EE
-all day | 21st Century Evening Sale | Christie's, New York | https://www.christies.com/en/auction/auction-31150
-all day | Axel Tosca’s Cuban Jam | Zinc Bar | https://www.zincbar.com/event/axel-toscas-cuban-jam-48/
-all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
-all day | Einstein on the Beach, 50th anniversary | BAM | Per ticket | https://www.bam.org/nextwave
-all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-all day | Jeremy Dutton | The Jazz Gallery | https://jazzgallery.org/calendar/jeremy-dutton-nov-19-2026
-all day | Lucid Duo: Tradition & Innovation – 15 Years of Marimba Duo Performance | Austrian Cultural Forum | https://acfny.org/event/lucid-duo/
-all day | NYC Jewelry Week | Citywide | https://nycjewelryweek.com/
-all day | Recital: Deepa Johnny & Jonathan Ware | Park Avenue Armory, Board of Officers Room | https://www.armoryonpark.org/season-events/event-series/recital-series/
-Standing options: Chelsea gallery receptions; Dizzy's Club Late Night Session; Flatiron Wines tasting; ICP $5 Thursday; New Museum pay-what-you-wish Thursday; The Django
-
-## Friday Nov 20
-2:00pm | Phone-Free Friday | Museum of the Moving Image | https://movingimage.org/event/phone-free-friday/2026-11-20/
-4:00pm | Bowery Art Space | New Museum | https://www.newmuseum.org/event/11-20-2026/
-5:30pm | Designed to Be Red Curatorial Tour | Poster House | Free | https://posterhouse.org/event/designed-to-be-red-curatorial-tour-2/
-5:30pm | Indigenous Designers Night with Relative Arts | Poster House | Free | https://posterhouse.org/event/indigenous-designers-night-with-relative-arts/
-6:00pm | Highrise Food Co. Launch Party | Brooklyn, NY | Free | https://luma.com/i2zndqmy
-6:00pm | Vinny Guadagnino, Isiah Kelly, Isabel Hagen, Fabrizio Copano, Jonathan Van Halem | New York Comedy Club on 4th Street | $20.00 | https://newyorkcomedyclub.com/events/vinny-guadagnino-isiah-kelly-isabel-hagen-fabrizio-copano-jonathan-van-halem
-6:15pm | Secret Headliner | New York Comedy Club Upper West Side | $29.00 | https://newyorkcomedyclub.com/events/secret-headliner-1
-6:30pm | Lolita | Museum of the Moving Image | https://movingimage.org/event/lolita-2026/
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Brooke Candy | https://www.elsewhere.club/
-7:00pm | Brooke Candy, Bbyafricka, Mel 4evr | Elsewhere | https://www.elsewhere.club/
-7:00pm | Miss Madeline | Elsewhere | https://www.elsewhere.club/
-7:00pm | Miss Madeline, Somewhere Special (DJ Set), Cute Door | Elsewhere | https://www.elsewhere.club/
-7:00pm | Rusty Supper Club x PTMY Friendsgiving (A City Harvest Fundraiser) | 299 S 4th St | $10 | https://luma.com/pleasedto-ham7
-7:30pm | Tristan & Yseult | St. Ann's Warehouse | https://stannswarehouse.org/show/tristan-yseult-22/
-8:00pm | Crackhead Barney + Ann Liv Young | The Poetry Project | https://www.poetryproject.org/events/crackhead-barney-ann-liv-young
-8:00pm | Jenůfa | Metropolitan Opera | https://www.metopera.org/calendar/
-8:00pm | Love Isn’t Blind | A Comedy/Dating Show Where the Men Can’t Speak | Littlefield | https://littlefieldnyc.com/event/
-8:00pm | The New York Pops | Carnegie Hall, Stern Auditorium | https://www.carnegiehall.org/events
-9:00pm | Chatroom: Jorrell & Kristen London (vinyl set) - Free w/ RSVP | Elsewhere | https://www.elsewhere.club/
-11:00pm | WHINE SLOW – NYC’s Biggest Dancehall & Soca Party | Littlefield | https://littlefieldnyc.com/event/
-all day | Alexis Cuadrado Group "Silent Film Scores for Social Justice" Album Release | The Jazz Gallery | https://jazzgallery.org/calendar/alexis-cuadrado-nov-20-2026
-all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
-all day | Einstein on the Beach, 50th anniversary | BAM | Per ticket | https://www.bam.org/nextwave
-all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-all day | Herbert Lust: Collector, Scholar, Friend Day Sale | Christie's, New York | https://www.christies.com/auction/auction-31037?page=1&sortby=lotnumber&themes=18139386
-all day | NYC Jewelry Week | Citywide | https://nycjewelryweek.com/
-all day | PoetryFest | Irish Arts Center | Per ticket | https://irishartscenter.org/
-all day | Post-War and Contemporary Art Day Sale | Christie's, New York | https://www.christies.com/en/auction/auction-31037
-all day | Recital: Deepa Johnny & Jonathan Ware | Park Avenue Armory, Board of Officers Room | https://www.armoryonpark.org/season-events/event-series/recital-series/
-all day | The Mingus Dynasty | Zinc Bar | https://www.zincbar.com/event/the-mingus-dynasty-4/
-Standing options: Dizzy's Club Late Night Session; Flatiron Wines tasting; Morgan Library free Friday evening; Studio Museum open late; The Django; The Met open late; Whitney Free Friday Nights
-
-## Saturday Nov 21
-9:30am | Alo Flatiron: Alo Runners Club | ALO | Free | https://luma.com/576alwfq
-10:00am | Explorer Cubs with Malaika Vaz | The Explorers Club | https://www.explorers.org/calendar-of-events/explorer-cubs-with-malaika-vaz/
-10:00am | Saturday Science for Students | The Explorers Club | https://www.explorers.org/calendar-of-events/saturday-science-for-students-17/
-10:00am | Teen Studio: Drawing From the Figure | The Frick Collection | https://www.frick.org/calendar
-10:30am | Mozart for Munchkins: Gratitude through Music | Greenwich House Music School | $37 | https://greenwichhouse.org/event/mozart-for-munchkins-gratitude-through-music/
-11:00am | Pass the Warmth | New Museum | https://www.newmuseum.org/event/11-21-2026/
-12:30pm | The Muppets Take Manhattan + The Muppet Show with Liza Minnelli | Museum of the Moving Image | https://movingimage.org/event/the-muppets-take-manhattan-2026/2026-11-21/
-1:00pm | La Bohème | Metropolitan Opera | https://www.metopera.org/calendar/
-2:00pm | Siri Hustvedt – Dance Around the Self | Scandinavia House | https://www.scandinaviahouse.org/event/siri-hustvedt-dance-around-the-self/
-2:00pm | “A Kaleidoscope of Favorites”: piano recital with Asiya Korepanova | Bargemusic | https://www.bargemusic.org/concert/a-kaleidoscope-of-favorites-piano-recital-with-asiya-korepanova/
-2:00pm | “Seasons and Pictures”: piano recital with Asiya Korepanova | Bargemusic | https://www.bargemusic.org/concert/a-kaleidoscope-of-favorites-piano-recital-with-asiya-korepanova/
-3:00pm | Jim Henson Exhibition Guided Tours | Museum of the Moving Image | https://movingimage.org/event/30518/2026-11-21/
-3:30pm | Paths of Glory | Museum of the Moving Image | https://movingimage.org/event/paths-of-glory-2026/
-4:00pm | Jessica Levin, Mike Bramante, Chris Barnes, Julia Kastner | New York Comedy Club Upper West Side | $20.00 | https://newyorkcomedyclub.com/events/jessica-levin-mike-bramante-chris-barnes-julia-kastner
-5:00pm | James Austin Smith and Friends | Carnegie Hall, Resnick Education Wing | https://www.carnegiehall.org/events
-5:00pm | LeClerc, Talent Harris Jr, Rachel Williams, Lily Lester | New York Comedy Club | $20.00 | https://newyorkcomedyclub.com/events/leclerc-talent-harris-jr-rachel-williams-lily-lester
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:30pm | Tristan & Yseult | St. Ann's Warehouse | https://stannswarehouse.org/show/tristan-yseult-24/
-8:00pm | Switch n’ Play presents: Switch n’ Playbill | Littlefield | https://littlefieldnyc.com/event/
-8:00pm | Tosca | Metropolitan Opera | https://www.metopera.org/calendar/
-8:30pm | ASK RONNA: RONNUKAH LIVE! with Ronna Glickman and Bryan Safi | The Bell House | https://www.ticketmaster.com/ask-ronna-ronnukah-live-with-ronna-brooklyn-new-york-11-21-2026/event/300065220B2CBAD0
-10:00pm | Switch N’ Playbill Afterparty @ Parklife | Littlefield | https://littlefieldnyc.com/event/
-10:30pm | Chatroom: Taina Enikeyi - Free w/ RSVP | Elsewhere | https://www.elsewhere.club/
-all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
-all day | Einstein on the Beach, 50th anniversary | BAM | Per ticket | https://www.bam.org/nextwave
-all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-all day | NYC Jewelry Week | Citywide | https://nycjewelryweek.com/
-all day | PoetryFest | Irish Arts Center | Per ticket | https://irishartscenter.org/
-all day | Recital: Deepa Johnny & Jonathan Ware | Park Avenue Armory, Board of Officers Room | https://www.armoryonpark.org/season-events/event-series/recital-series/
-all day | TJG Joyce Wein Mentoring Series: Marcus Gilmore & Ryoma Takenaga | The Jazz Gallery | https://jazzgallery.org/calendar/mentoring-series-nov-21-2026-marcus-gilmore-ryoma-takenada
-Standing options: Dizzy's Club Late Night Session; Flatiron Wines Saturday tasting; Segue reading series; The Django; The Met open late
-
-## Sunday Nov 22
-11:00am | MoMI Merch Meet | Museum of the Moving Image | https://movingimage.org/event/momi-merch-meet/
-12:30pm | The Muppets Take Manhattan + The Muppet Show with Liza Minnelli | Museum of the Moving Image | https://movingimage.org/event/the-muppets-take-manhattan-2026/2026-11-22/
-2:00pm | Candide Quartet Plays Beethoven, Bartok, and Vrebalov | Bargemusic | https://www.bargemusic.org/concert/candide-quartet-plays-beethoven-bartok-and-vrebalov/
-2:00pm | Candide Quartet Plays Bernstein, Marsalis, Mendelssohn, and Vrebalov | Bargemusic | https://www.bargemusic.org/concert/candide-quartet-plays-beethoven-bartok-and-vrebalov/
-2:00pm | Tristan & Yseult | St. Ann's Warehouse | https://stannswarehouse.org/show/tristan-yseult-25/
-5:00pm | The Music of Siena: Graindelavoix | The Frick Collection | https://www.frick.org/calendar
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Bill Charlap Solo Piano | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Criminal Presents: Don't Worry with Phoebe Judge | The Bell House | https://www.ticketmaster.com/criminal-presents-dont-worry-with-phoebe-brooklyn-new-york-11-22-2026/event/300065343E6B8FB0
-7:30pm | Jason Kao Hwang’s Human Rites Trio | Greenwich House Music School | $20 – $25 | https://greenwichhouse.org/event/jason-kao-hwangs-human-rites-trio/
-all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
-all day | Frick Garden Court concert | The Frick Collection | Free | https://www.frick.org/programs/concerts
-all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-all day | NYC Jewelry Week | Citywide | https://nycjewelryweek.com/
-all day | PoetryFest | Irish Arts Center | Per ticket | https://irishartscenter.org/
-all day | Valtinho Anastácio | Zinc Bar | https://www.zincbar.com/event/valtinho-anastacio-80/
-Standing options: Guggenheim pay-what-you-wish; Studio Museum free Sunday; The Django
 
 ## Monday Nov 23
 6:00pm | Uncharted Mythologies of Ice, Sea, and Space | The Explorers Club | https://www.explorers.org/calendar-of-events/uncharted-mythologies-of-ice-sea-and-space/
+6:30pm | How The Internet Changed Us: Infocracy - Byung-Chul Han Reading Group | 29 Nassau Ave | Free | https://luma.com/zz0yobpw
+7:00pm | Jessica Kirson Live in New York | New York Comedy Club | $35.00 | https://newyorkcomedyclub.com/events/jessica-kirson-live-in-new-york-2026-11-24190000
 7:00pm | Manhattan School of Music | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
 7:00pm | Poetry Meets Performance; Five-Session Workshop with Maya Martinez | The Poetry Project | https://www.poetryproject.org/events/poetry-meets-performance-five-session-workshop-with-maya-martinez
+7:30pm | Good Eggs ft: Mark Normand, Gary Vider, Matt Ruby, Meghan Hanley, Kevin McCaffrey | New York Comedy Club Upper West Side | $25.00 | https://newyorkcomedyclub.com/events/good-eggs-ft-mark-normand-gary-vider-matt-ruby-meghan-hanley-kevin-mccaffrey
 7:30pm | La Bohème | Metropolitan Opera | https://www.metopera.org/calendar/
 all day | Chris Beck Quartet | Zinc Bar | https://www.zincbar.com/event/chris-beck-quartet-3/
 all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
@@ -136,20 +16,29 @@ all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwic
 all day | Met Opera Under 40 night | Metropolitan Opera | $50 to $110 | https://www.metopera.org/
 all day | TJG George Wein Fellowship Commission 2026 presents Becca Stevens | The Jazz Gallery | https://jazzgallery.org/calendar/becca-stevens-nov-23-24-2026
 all day | TJG Joyce Wein Mentoring Series '26 Presents Logan Richardson & Esteban Castro at Bar Lunatico | The Jazz Gallery | https://jazzgallery.org/calendar/logan-esteban-2026-nov-23
+all day | TJG Joyce Wein Mentoring Series '26 Presents Logan Richardson & Esteban Castro at Bar LunÁtico | The Jazz Gallery | https://jazzgallery.org/calendar/logan-esteban-2026-nov-23
 Standing options: The Django; Vanguard Jazz Orchestra
 
 ## Tuesday Nov 24
+11:00am | The Farmlink Project x 260 Sample Sale: Apple Picking in NYC | 261 5th Ave | Free | https://luma.com/wdgdacg6
+5:00pm | Building the New Energy Frontier at SPC NYC | New York, New York | Free | https://luma.com/energy-spc-nyc
 7:00pm | Bennie Wallace: BackCountry Jazz with Herlin Riley | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:00pm | Canceled Comedy ft: Keith Robinson, Matt Richards, Vik Saytha, Alex Babbitt, Natalie Cuomo, Olivia Carter | New York Comedy Club | $25.00 | https://newyorkcomedyclub.com/events/keith-robinson-matt-richards-vik-saytha-alex-babbitt-natalie-cuomo-olivia-carter
 7:30pm | GHMS Jazz Vocal Workshop Recital | Greenwich House Music School | Free | https://greenwichhouse.org/event/ghms-jazz-vocal-workshop-recital/
+7:30pm | Judy Gold | New York Comedy Club Upper West Side | $35.00 | https://newyorkcomedyclub.com/events/judy-gold-2026-11-24193000
 7:30pm | La Bohème | Metropolitan Opera | https://www.metopera.org/calendar/
 8:00pm | Dinner for One Presents: Friendsgiving | Littlefield | https://littlefieldnyc.com/event/
 all day | April Varner Quartet | Zinc Bar | https://www.zincbar.com/event/april-varner-quartet-2/
+all day | April Varner Quartet – Album release celebration | Zinc Bar | https://www.zincbar.com/event/april-varner-quartet-2/
 all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
 all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
 Standing options: Arturo O'Farrill Afro Latin Jazz Orchestra; Guggenheim pay-what-you-wish; The Django
 
 ## Wednesday Nov 25
+10:00am | Children’s Center Holiday Closure | Scandinavia House | https://www.scandinaviahouse.org/event/childrens-center-holiday-closure-3/2026-11-25/
 7:00pm | Herlin Riley and Friends | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:00pm | Ian Fidance, Dean Edwards, Katie Boyle, Neko White, Nick Tilleli | New York Comedy Club Upper West Side | $25.00 | https://newyorkcomedyclub.com/events/ian-fidance-dean-edwards-katie-boyle-neko-white-nick-tilleli
+7:45pm | Ian Fidance, Jack Finnegan, Neko White, Philipp Kostelecky | New York Comedy Club | $25.00 | https://newyorkcomedyclub.com/events/ian-fidance-jack-finnegan-neko-white-philipp-kostelecky
 10:00pm | DayBreak | Elsewhere | https://www.elsewhere.club/
 all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
 all day | Dion Berardo Trio | Zinc Bar | https://www.zincbar.com/event/dion-berardo-trio-5/
@@ -157,6 +46,67 @@ all day | Dion Berardo Trio – Special guest Jerry Weldon on sax | Zinc Bar | h
 all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
 all day | William Hill III Trio | Zinc Bar | https://www.zincbar.com/event/william-hill-iii-trio-13/
 Standing options: The Django
+
+## Thursday Nov 26
+8:00am | Holiday Closure — Children’s Center, Galleries, Shop | Scandinavia House | https://www.scandinaviahouse.org/event/holiday-closure-childrens-center-galleries-shop-3/
+11:00am | Thanksgiving Feast at Björk Cafe & Bistro | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/thanksgiving-feast-at-bjork-cafe-bistro-4/
+7:00pm | Thanksgiving with Herlin Riley | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+all day | Axel Tosca’s Cuban Jam | Zinc Bar | https://www.zincbar.com/event/axel-toscas-cuban-jam-49/
+all day | Club Closed – Thanksgiving | The Explorers Club | https://www.explorers.org/calendar-of-events/club-closed-thanksgiving-2026/
+all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
+all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
+Standing options: Chelsea gallery receptions; Dizzy's Club Late Night Session; Flatiron Wines tasting; ICP $5 Thursday; New Museum pay-what-you-wish Thursday; The Django
+
+## Friday Nov 27
+8:00am | Black Friday bRUNch | Brooklyn Running Company | Free | https://luma.com/o6dlv3p0
+10:00am | Children’s Center Holiday Closure | Scandinavia House | https://www.scandinaviahouse.org/event/childrens-center-holiday-closure-3/2026-11-27/
+11:00am | Black Friday Brunch 2026 at Björk Cafe & Bistro | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/black-friday-brunch-at-bjork-cafe-bistro-2026/
+11:00am | Black Friday Sale at the Shop | Scandinavia House | https://www.scandinaviahouse.org/event/black-friday-sale-at-the-shop/2026-11-27/
+11:00am | First of Advent Special | Björk Cafe & Bistro | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/first-of-advent-special-bjork-cafe-bistro/
+12:30pm | The Muppet Christmas Carol: The Uncut Version | Museum of the Moving Image | https://movingimage.org/event/the-muppet-christmas-carol-the-uncut-version/2026-11-27/
+2:15pm | Bells Are Ringing | Museum of the Moving Image | https://movingimage.org/event/bells-are-ringing/
+3:00pm | Adherence Studio x Lore Bathing Club | Lore Bathing Club | Free | https://luma.com/v8tqzxed
+6:00pm | New York Comedy Club Presents | New York Comedy Club on 4th Street | $25.00 | https://newyorkcomedyclub.com/events/new-york-comedy-club-presents-2026-11-27180000
+7:00pm | Herlin Riley and Friends | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:30pm | Samson et Dalila | Metropolitan Opera | https://www.metopera.org/calendar/
+10:00pm | STAMPED | https://www.elsewhere.club/
+all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
+all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
+all day | Joe Martin Quartet | The Jazz Gallery | https://jazzgallery.org/calendar/joe-martin-nov-27-28-2026
+all day | Nick Biello Quintet | Zinc Bar | https://www.zincbar.com/event/nick-biello-quintet-3/
+Standing options: Dizzy's Club Late Night Session; Flatiron Wines tasting; Morgan Library free Friday evening; Studio Museum open late; The Django; The Met open late; Whitney Free Friday Nights
+
+## Saturday Nov 28
+11:00am | Black Friday Sale at the Shop | Scandinavia House | https://www.scandinaviahouse.org/event/black-friday-sale-at-the-shop/2026-11-28/
+11:00am | Touch Object Experience | Museum of the Moving Image | https://movingimage.org/event/touch-object-experience/2026-11-28/
+12:30pm | A Second Life Mercato | 435 S 5th St | Free | https://luma.com/k8s8hd3w
+1:00pm | Father of the Bride | Museum of the Moving Image | https://movingimage.org/event/father-of-the-bride/
+1:00pm | La Bohème | Metropolitan Opera | https://www.metopera.org/calendar/
+2:00pm | “Divertimento”: string trios by Mozart and Beethoven | Bargemusic | https://www.bargemusic.org/concert/divertimento-string-trios-by-mozart-and-beethoven/
+3:00pm | Sky Studio: Postcards from the Bowery | New Museum | https://www.newmuseum.org/event/11-28-2026/
+7:00pm | Herlin Riley and Friends | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+8:00pm | A Sexy Unique Christmas | The Bell House | https://www.ticketmaster.com/a-sexy-unique-christmas-brooklyn-new-york-11-28-2026/event/3000655C0991BE26
+8:00pm | Samson et Dalila | Metropolitan Opera | https://www.metopera.org/calendar/
+10:30pm | DICKAPPOINTMENT INVITES: TROMAC With Kenni Javon and Libby Brothers | Elsewhere | https://www.elsewhere.club/
+11:00pm | BASHMENT IN BK – Brooklyn’s Biggest Dancehall Party (Thanksgiving Special) | Littlefield | https://littlefieldnyc.com/event/
+all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
+all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
+all day | Met Opera Under 40 night | Metropolitan Opera | $50 to $110 | https://www.metopera.org/
+all day | TJG Joyce Wein Mentoring Series: Marcus Gilmore & Ryoma Takenaga at Ars Nova Workshop | The Jazz Gallery | https://jazzgallery.org/calendar/mentoring-series-nov-28-2026-marcus-gilmore-ryoma-takenada
+Standing options: Dizzy's Club Late Night Session; Flatiron Wines Saturday tasting; The Django; The Met open late
+
+## Sunday Nov 29
+11:00am | Black Friday Sale at the Shop | Scandinavia House | https://www.scandinaviahouse.org/event/black-friday-sale-at-the-shop/2026-11-29/
+11:00am | First of Advent Special | Björk Cafe & Bistro | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/first-of-advent-special-bjork-cafe-bistro/
+11:15am | Fall Yoga with The Yoga Room | Museum of the Moving Image | https://movingimage.org/event/fall-yoga-with-the-yoga-room/2026-11-29/
+12:00pm | A Boy Named Charlie Brown | Museum of the Moving Image | https://movingimage.org/event/a-boy-named-charlie-brown/
+2:00pm | “Divertimento”: String Trios of Mozart and Beethoven | Bargemusic | https://www.bargemusic.org/concert/divertimento-string-trios-of-mozart-and-beethoven/
+7:00pm | Herlin Riley and Friends | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:30pm | The Silver Lining with Gianmarco Soresi | The Bell House | https://www.ticketmaster.com/the-silver-lining-with-gianmarco-soresi-brooklyn-new-york-11-29-2026/event/300064FDF2928D8E
+all day | DOC NYC | Various theaters | Passes on sale | https://www.docnyc.net/
+all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
+all day | Valtinho Anastácio | Zinc Bar | https://www.zincbar.com/event/valtinho-anastacio-81/
+Standing options: Guggenheim pay-what-you-wish; Studio Museum free Sunday; The Django
 
 ## Tickets going on sale (next 30 days)
 Dec 1 | Carnegie Hall Notables $20 tickets on sale | https://www.carnegiehall.org/

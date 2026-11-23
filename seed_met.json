@@ -144,18 +144,6 @@
   "origin": "met_opera"
  },
  {
-  "title": "Medea",
-  "start": "2026-10-30T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
   "title": "La Bohème",
   "start": "2026-10-31T13:00:00-04:00",
   "category": "opera_classical",
@@ -181,18 +169,6 @@
  },
  {
   "title": "Tosca",
-  "start": "2026-11-04T19:30:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "Tosca",
   "start": "2026-11-06T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -205,43 +181,7 @@
  },
  {
   "title": "Tosca",
-  "start": "2026-11-07T20:00:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "Tosca",
   "start": "2026-11-09T19:30:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "Tosca",
-  "start": "2026-11-10T19:30:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "Tosca",
-  "start": "2026-11-13T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -276,7 +216,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Jenůfa",
+  "title": "Tosca",
   "start": "2026-11-17T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -289,18 +229,6 @@
  },
  {
   "title": "Tosca",
-  "start": "2026-11-19T20:00:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "Jenůfa",
   "start": "2026-11-20T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -314,18 +242,6 @@
  {
   "title": "La Bohème",
   "start": "2026-11-21T13:00:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "Tosca",
-  "start": "2026-11-21T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -516,7 +432,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-11T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -552,7 +468,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-13T14:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -588,7 +504,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-17T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -612,7 +528,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-19T13:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -636,7 +552,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-20T14:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -672,7 +588,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-24T12:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -684,7 +600,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-26T12:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -696,7 +612,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-26T18:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -708,7 +624,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-28T11:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -720,7 +636,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Die Zauberflote Reduction",
+  "title": "Tosca",
   "start": "2026-12-30T12:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -732,7 +648,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Fanciulla del West",
+  "title": "Tosca",
   "start": "2026-12-31T18:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -768,7 +684,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Fanciulla del West",
+  "title": "Tosca",
   "start": "2027-01-05T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -792,7 +708,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Fanciulla del West",
+  "title": "Tosca",
   "start": "2027-01-08T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -828,7 +744,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Otello",
   "start": "2027-01-12T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -840,7 +756,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Otello",
+  "title": "Tosca",
   "start": "2027-01-13T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -852,7 +768,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Otello",
   "start": "2027-01-15T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -876,7 +792,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Otello",
+  "title": "Tosca",
   "start": "2027-01-16T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -888,7 +804,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Otello",
   "start": "2027-01-17T15:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -900,7 +816,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Otello",
+  "title": "Tosca",
   "start": "2027-01-19T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -936,7 +852,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Otello",
   "start": "2027-01-22T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -948,7 +864,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Otello",
+  "title": "Tosca",
   "start": "2027-01-23T13:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -972,7 +888,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Otello",
   "start": "2027-01-24T15:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -996,7 +912,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Otello",
+  "title": "Tosca",
   "start": "2027-01-27T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -1008,7 +924,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Otello",
   "start": "2027-01-29T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -1032,7 +948,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Otello",
+  "title": "Tosca",
   "start": "2027-01-30T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -1046,6 +962,18 @@
  {
   "title": "The Met Orchestra",
   "start": "2027-02-04T20:00:00-05:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Met Orchestra Chamber Ensemble",
+  "start": "2027-03-02T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1176,7 +1104,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Otello",
   "start": "2027-04-28T19:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -1200,7 +1128,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Otello",
   "start": "2027-04-30T19:30:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -1212,7 +1140,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Otello",
   "start": "2027-05-01T13:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
