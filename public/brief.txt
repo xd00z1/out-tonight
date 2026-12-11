@@ -1,84 +1,25 @@
 Out Tonight: NYC culture picks for the next 7 days
-Updated Mon Dec 7 2026, 6:29pm New York time. All times America/New_York.
+Updated Thu Dec 10 2026, 9:58pm New York time. All times America/New_York.
 Format: day | time | title | venue | cost | link. Full data: events.json
-
-## Monday Dec 7
-1:00pm | Exhibition Talk | "Siena: The Art of Bronze: A Conservator's Perspective" | The Frick Collection | https://www.frick.org/calendar
-5:30pm | Intellectuals: The Great Divide | Fabrik NYC | Free | https://luma.com/4jy5br4q
-5:30pm | Vince Giordano & The Nighthawks | Birdland Theater | $24.91 to $45.76 | https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks-7/
-6:00pm | Elephants in the Fog: New York Screening Hosted by Elliot Page and Isabel Sandoval | Tribeca Screening Room | Free | https://luma.com/5esolkmb
-6:00pm | Saving Big Cats | The Explorers Club | https://www.explorers.org/calendar-of-events/saving-big-cats/
-7:00pm | Holidays, The Ted Nash Big Band featuring special guest Kristen Lee Sergeant | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Sarah Cooper, Alingon Mitra, Brendan Sagalow, Justin Martindale | New York Comedy Club | Free | https://newyorkcomedyclub.com/events/sarah-cooper-alingon-mitra-brendan-sagalow-justin-martindale
-7:00pm | Ted Nash Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:30pm | Good Eggs ft: Mark Normand, Caroline Hanes, Matt Ruby, Shivani Dave | New York Comedy Club Upper West Side | $25.00 | https://newyorkcomedyclub.com/events/mark-normand-caroline-hanes-matt-ruby-shivani-dave
-8:00pm | The Christmas Tour 2026 | Carnegie Hall, Stern Auditorium | https://www.carnegiehall.org/events
-8:00pm | The Moth StorySLAM | The Bell House | https://www.ticketmaster.com/the-moth-storyslam-brooklyn-new-york-12-07-2026/event/300064BB1ED8EA7D
-8:00pm | While You Were Screening: A Night of Short Films and Standup | Littlefield | https://littlefieldnyc.com/event/
-all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-all day | Vandoren Holiday Sax Section | Zinc Bar | https://www.zincbar.com/event/vandoren-holiday-sax-section-2/
-Standing options: The Django; Vanguard Jazz Orchestra
-
-## Tuesday Dec 8
-7:00am | Grid City: In Memory, Robert Stern and Frank Gehry | 180 Maiden Ln | Free | https://luma.com/m13mwgf4
-5:30pm | Vince Giordano & The Nighthawks | Birdland Theater | $24.91 to $45.76 | https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks-7/
-6:00pm | sudocute: small talk | Brooklyn, NY | $5 | https://luma.com/q13tor0b
-7:00pm | Bike Routes, Good Sleepy | https://www.elsewhere.club/
-7:00pm | Bluesday: Marvin Sewell | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Bluesday: TBD | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:00pm | Jessica Kirson Live in New York | New York Comedy Club | $35.00 | https://newyorkcomedyclub.com/events/jessica-kirson-live-in-new-york-2026-12-08190000
-7:00pm | Saigon | St. Ann's Warehouse | https://stannswarehouse.org/show/saigon-5/
-7:00pm | Traces | Nordic & Baltic Oscar Contenders | Scandinavia House | https://www.scandinaviahouse.org/event/traces-nordic-baltic-oscar-contenders/
-7:30pm | Alyce Chan | New York Comedy Club Upper West Side | $25.00 | https://newyorkcomedyclub.com/events/alyce-chan-2026-12-08193000
-7:30pm | Ariel Quartet | Carnegie Hall, Weill Recital Hall | https://www.carnegiehall.org/events
-7:30pm | Maria Stuarda | Metropolitan Opera | https://www.metopera.org/calendar/
-8:00pm | PUNDERDOME®: NYC’s Comedy PUN-SLAM Compuntition is December 8! | Littlefield | https://littlefieldnyc.com/event/
-all day | Caelan Cardello Trio | Zinc Bar | https://www.zincbar.com/event/caelan-cardello-trio-5/
-all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-all day | Magnificent Jewels | Christie's, New York | https://www.christies.com/en/auction/auction-31157
-all day | Marina Abramović: Balkan Erotic Epic | Park Avenue Armory, Drill Hall | https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/
-all day | Steinkellner / Novak: A Christmas Journey | Austrian Cultural Forum | https://acfny.org/event/steinkellner-novak/
-all day | Willer Delisfort and Jason Marshall | Zinc Bar | https://www.zincbar.com/event/willer-delisfort-and-jason-marshall/
-all day | Willerm Delisfort and Jason Marshall | Zinc Bar | https://www.zincbar.com/event/willerm-delisfort-and-jason-marshall-dec8/
-Standing options: Arturo O'Farrill Afro Latin Jazz Orchestra; Guggenheim pay-what-you-wish; The Django
-
-## Wednesday Dec 9
-5:00pm | Fashion Diplomacy: Estonian Design House, Year-End Celebration | 456 W Broadway | Free | https://luma.com/thecanvas-h5c9
-7:00pm | Eric Neumann, Liz Glazer, Jared Goldstein, Carolina Montesquieu, Jatty Robinson | New York Comedy Club Upper West Side | $25.00 | https://newyorkcomedyclub.com/events/eric-neumann-liz-glazer-jared-goldstein-carolina-montesquieu-jatty-robinson
-7:00pm | Fall 2026 Workshop Reading | The Poetry Project | https://www.poetryproject.org/events/fall-2026-workshop-reading
-7:00pm | Saigon | St. Ann's Warehouse | https://stannswarehouse.org/show/saigon-6/
-7:00pm | TONI, Bade | Elsewhere | https://www.elsewhere.club/
-7:00pm | TONI, Bade, Hanna Rojo | Elsewhere | https://www.elsewhere.club/
-7:00pm | They Are Gutting a Body of Water, Taxidermists | Elsewhere | https://www.elsewhere.club/
-7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
-7:30pm | La Bohème | Metropolitan Opera | https://www.metopera.org/calendar/
-7:30pm | Larry Christmas! a Comedy & Music Holiday Show | The Bell House | https://www.ticketmaster.com/larry-christmas-a-comedy-music-holiday-brooklyn-new-york-12-09-2026/event/300065610D23AA79
-7:45pm | Story Warz w/ Big Jay Oakerson, Luis J Gomez + Special Guests | New York Comedy Club | $25.00 | https://newyorkcomedyclub.com/events/story-warz-w-big-jay-oakerson-luis-j-gomez-special-guests-2026-12-09194500
-8:00pm | Mortified NYC Live Show | Littlefield | https://littlefieldnyc.com/event/
-all day | Anthology of Design: Masterworks from a French-American Collection | Christie's, New York | https://www.christies.com/en/auction/auction-31642
-all day | Balkan Erotic Epic installation | Park Avenue Armory | https://www.armoryonpark.org/season-events/2026-season/installation-balkan-erotic-epic/
-all day | Bryan Eng Trio | Zinc Bar | https://www.zincbar.com/event/bryan-eng-trio-2/
-all day | Design | Christie's, New York | https://www.christies.com/en/auction/auction-31153
-all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-all day | Marina Abramović: Balkan Erotic Epic | Park Avenue Armory, Drill Hall | https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/
-all day | Marta Sánchez Quartet | Zinc Bar | https://www.zincbar.com/event/marta-sanchez-quartet-3/
-all day | TJG Residency Commission '26 presents Hannah Marks | The Jazz Gallery | https://jazzgallery.org/calendar/hannah-marks-dec-9-10-2026
-Standing options: The Django
 
 ## Thursday Dec 10
 9:00am | Member Mornings | Poster House | https://posterhouse.org/event/member-mornings-9/
 4:00pm | Jim Henson Exhibition Guided Tours | Museum of the Moving Image | https://movingimage.org/event/30518/2026-12-10/
 5:00pm | Docent Tour: Günther Kieser’s Music Posters | Poster House | Free | https://posterhouse.org/event/docent-tour-gunther-kiesers-music-posters/
 5:00pm | MoMI LAB Public Tours | Museum of the Moving Image | https://movingimage.org/event/momi-lab-public-tours/2026-12-10/
+6:00pm | Artifice: Operating Conditions | Onassis ONX | $43.55 | https://luma.com/os7vnojb
 6:00pm | Comedy Mob Presents: The Lineup | New York Comedy Club | Free | https://newyorkcomedyclub.com/events/comedy-mob-presents-the-lineup-2026-12-10180000
+6:00pm | Double Diamond x Designers & Machines | New York, NY | Free | https://luma.com/double-diamond-dec-2026
 6:00pm | Save the Date – The Explorers Club Holiday Party | The Explorers Club | https://www.explorers.org/calendar-of-events/the-explorers-club-holiday-party-2026/
 6:00pm | The Explorers Club Holiday Party | The Explorers Club | https://www.explorers.org/calendar-of-events/the-explorers-club-holiday-party-2026/
 6:30pm | Weirdo Night on the Bowery | New Museum | https://www.newmuseum.org/event/12-10-2026/
 7:00pm | Saigon | St. Ann's Warehouse | https://stannswarehouse.org/show/saigon-7/
 7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
 7:30pm | Jack Shep presents: Wanting to be Cool, Having to be Funny | The Bell House | https://www.ticketmaster.com/jack-shep-presents-wanting-to-be-brooklyn-new-york-12-10-2026/event/300065524BE1A51B
 7:30pm | Judah Friedlander, Daniel Geneen, Caroline Hanes | New York Comedy Club Upper West Side | Free | https://newyorkcomedyclub.com/events/judah-friedlander-daniel-geneen-caroline-hanes
-7:30pm | La Bohème | Metropolitan Opera | https://www.metopera.org/calendar/
+10:25pm | Erin Jackson, Jatty Robinson, Samantha Santos, Carmen Lagala | New York Comedy Club on 4th Street | $15.00 | https://newyorkcomedyclub.com/events/erin-jackson-jatty-robinson-samantha-santos-carmen-lagala
+10:30pm | Ian Fidance, Jack Finnegan, Ashton Womack, Ariel Elias, Jason Choi | New York Comedy Club | $15.00 | https://newyorkcomedyclub.com/events/ian-fidance-jack-finnegan-ashton-womack-ariel-elias-jason-choi
 all day | Axel Tosca’s Cuban Jam | Zinc Bar | https://www.zincbar.com/event/axel-toscas-cuban-jam-51/
 all day | Balkan Erotic Epic installation | Park Avenue Armory | https://www.armoryonpark.org/season-events/2026-season/installation-balkan-erotic-epic/
 all day | Design | Christie's, New York | https://www.christies.com/en/auction/auction-31153
@@ -91,20 +32,29 @@ Standing options: Chelsea gallery receptions; Dizzy's Club Late Night Session; F
 
 ## Friday Dec 11
 1:00pm | Exhibition Talk | "Whistler & The Thames" | The Frick Collection | https://www.frick.org/calendar
+1:00pm | Manus Fellow Event | Tea Time Showdown | New York, NY | Free | https://luma.com/xle15mzd
 2:00pm | Phone-Free Friday | Museum of the Moving Image | https://movingimage.org/event/phone-free-friday-2/2026-12-11/
 4:00pm | Denim Reborn | Upcycling Workshop with Estonian Design House | Scandinavia House | https://www.scandinaviahouse.org/event/denim-reborn-upcycling-workshop-with-estonian-design-house/
+4:30pm | Rush Hour Performance | A Caspian Concert , View Details | Juilliard Station | Free | https://www.juilliard.edu/event/191296/rush-hour-performance-caspian-concert
+5:00pm | Grains de Verre — New York Pop-Up | The Ned NoMad | Free | https://luma.com/iw1voeq2
 5:00pm | Saving Marion Island’s Seabirds | The Explorers Club | https://www.explorers.org/calendar-of-events/saving-marion-islands-seabirds/
 5:00pm | Visita Guiada en Español: Diseñados para ser Rojos | Poster House | Free | https://posterhouse.org/event/visita-guiada-en-espanol-disenados-para-ser-rojos-3/
+5:30pm | Matthew Schultheis, Composition Lecture Performance , View Details | Juilliard, Morse Hall | Free | https://www.juilliard.edu/event/189141/matthew-schultheis-composition-lecture-performance
+6:00pm | Kevin Dombrowski, Cab Washington, Marc Theobald, Luisa Lange, Shivani Dave, Jason King | New York Comedy Club on 4th Street | $25.00 | https://newyorkcomedyclub.com/events/kevin-dombrowski-cab-washington-marc-theobald-luisa-lange-shivani-dave-jason-king
+6:00pm | Rush Hour Performance | Brahms: Handel Variations and Violin Sonata No. 2 , View Details | Juilliard Station | Free | https://www.juilliard.edu/event/191451/rush-hour-performance-brahms-handel-variations-and-violin-sonata-no-2
 6:00pm | The Blues Went Everywhere: Günther Kieser & Black American Music Abroad | Poster House | Free | https://posterhouse.org/event/the-blues-went-everywhere-gunther-kieser-black-american-music-abroad/
+6:15pm | Judah Friedlander, Sarah Cooper, Josh Gondelman, Will Purpura | New York Comedy Club Upper West Side | $20.00 | https://newyorkcomedyclub.com/events/judah-friedlander-sarah-cooper-josh-gondelman-will-purpura
 6:30pm | 2001: A Space Odyssey | Museum of the Moving Image | https://movingimage.org/event/2001-a-space-odyssey-2026/
 6:30pm | 2001: A Space Odyssey + Kubrick Rarities | Museum of the Moving Image | https://movingimage.org/event/2001-a-space-odyssey-2026/
+7:00pm | Maria Stuarda | Metropolitan Opera | https://www.metopera.org/calendar/
 7:00pm | Saigon | St. Ann's Warehouse | https://stannswarehouse.org/show/saigon-8/
 7:00pm | Scenic Route Presents: Mark William Lewis, Slauson Malone 1, Operelly +more | Elsewhere | https://www.elsewhere.club/
-7:00pm | Tosca | Metropolitan Opera | https://www.metopera.org/calendar/
+7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
 7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
 8:00pm | A Drinking Game NYC: The Muppet Christmas Carol | The Bell House | https://www.ticketmaster.com/a-drinking-game-nyc-the-muppet-brooklyn-new-york-12-11-2026/event/3000655EE6AAB899
 9:00pm | Chatroom: bloodsports (DJ Set ) - Free w/ RSVP | Elsewhere | https://www.elsewhere.club/
 10:30pm | Only Fire + guests TBA | Elsewhere | https://www.elsewhere.club/
+10:30pm | Scenic Route After Party DJ sets by: Deer Park b2b Waxse, Windy500 + more | Elsewhere | https://www.elsewhere.club/
 11:00pm | DETTY DECEMBER BK – Brooklyn’s Biggest Afrobeats & Amapiano Party | Littlefield | https://littlefieldnyc.com/event/
 all day | Balkan Erotic Epic installation | Park Avenue Armory | https://www.armoryonpark.org/season-events/2026-season/installation-balkan-erotic-epic/
 all day | GHP Artists Exhibition 2026 | Jane Hartsook Gallery | https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
@@ -119,22 +69,32 @@ Standing options: Dizzy's Club Late Night Session; Flatiron Wines tasting; Morga
 ## Saturday Dec 12
 10:00am | Explorer Cubs with Joseph Yoon | The Explorers Club | https://www.explorers.org/calendar-of-events/explorer-cubs-with-joseph-yoon/
 10:00am | Saturday Science for Students | The Explorers Club | https://www.explorers.org/calendar-of-events/saturday-science-for-students-18/
+11:00am | 4.2 Miles for Jacky #JackysRun | New York, NY | Free | https://luma.com/kxhq11no
+12:00pm | Fischersund Meet & Greet | Holidays at the Shop | Scandinavia House | https://www.scandinaviahouse.org/event/fischersund-meet-greet-holidays-at-the-shop/
 12:00pm | Holiday Julbord 2026 at Björk | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/2026-12-12/3/
 12:00pm | Holiday Julbord 2026 with Björk | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/2026-12-12/3/
+12:30pm | Pre-College String Orchestra Conducted by Nico Olarte-Hayes , View Details | Juilliard, Paul Hall | Free | https://www.juilliard.edu/event/186991/pre-college-string-orchestra-conducted-nico-olarte-hayes
 1:00pm | It’s a Wonderful Life 80th Anniversary + Book Event | Museum of the Moving Image | https://movingimage.org/event/its-a-wonderful-life-80th-anniversary/
-1:00pm | La Bohème | Metropolitan Opera | https://www.metopera.org/calendar/
+1:00pm | Juilliard Drama Presents "The Learned Ladies" , View Details | Stephanie P. McClelland Theater | https://www.juilliard.edu/event/185576/juilliard-drama-presents-learned-ladies
+1:00pm | Samson et Dalila | Metropolitan Opera | https://www.metopera.org/calendar/
+1:05pm | Pre-College Piano Performance Forum , View Details | Juilliard, Morse Hall | Free | https://www.juilliard.edu/event/187606/pre-college-piano-performance-forum
 2:00pm | Bookmaking | Workshop with Asf Fellow Marja Saleva | Scandinavia House | https://www.scandinaviahouse.org/event/bookmaking-workshop-with-asf-fellow-marja-saleva/
 2:00pm | Holiday Concert: Brahms Sextet in B-flat and Mozart Quintet in B-flat | Bargemusic | https://www.bargemusic.org/concert/holiday-concert-2/
 2:00pm | Holiday Concert: Opus 18, Beethoven and Brahms | Bargemusic | https://www.bargemusic.org/concert/holiday-concert-2/
 2:00pm | Pictures of Ghosts | Museum of the Moving Image | https://movingimage.org/event/pictures-of-ghosts-2026/
+3:00pm | No Free Lunch: Towards an Electronic Commons | New Museum | https://www.newmuseum.org/event/12-12-2026/
+3:00pm | Sky Studio: Large Array | New Museum | https://www.newmuseum.org/event/12-12-2026-2/
+4:00pm | Jatty Robinson, Kevin Dombrowski, Jonathan Van Halem, Shivani Dave | New York Comedy Club Upper West Side | $20.00 | https://newyorkcomedyclub.com/events/jatty-robinson-kevin-dombrowski-jonathan-van-halem-shivani-dave
+5:00pm | Grains de Verre — New York Pop-Up | The Ned NoMad | Free | https://luma.com/iw1voeq2
 5:00pm | Holiday Concert | Scandinavia House | https://www.scandinaviahouse.org/event/holiday-concert-5/2026-12-12/
+5:00pm | Jesse Eigner, Oscar Aydin, Meka Mo, Nick Smith | New York Comedy Club | $20.00 | https://newyorkcomedyclub.com/events/jesse-eigner-oscar-aydin-meka-mo-nick-smith
 6:00pm | Rules to Live By – With Jimmy Chin | The Explorers Club | https://www.explorers.org/calendar-of-events/rules-to-live-by-with-jimmy-chin/
 7:00pm | Lip Critic & the House of 1,000 Drums | Elsewhere | https://www.elsewhere.club/
 7:00pm | Saigon | St. Ann's Warehouse | https://stannswarehouse.org/show/saigon-9/
 7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
 7:30pm | Emily Wilson & Friends | The Bell House | https://www.ticketmaster.com/emily-wilson-friends-brooklyn-new-york-12-12-2026/event/300065591374DA44
 8:00pm | Daniil Trifonov, Piano | Carnegie Hall, Stern Auditorium | https://www.carnegiehall.org/events
-8:00pm | Maria Stuarda | Metropolitan Opera | https://www.metopera.org/calendar/
 9:45pm | The Bell House Stand Up Showcase | The Bell House | https://www.ticketmaster.com/the-bell-house-stand-up-showcase-brooklyn-new-york-12-12-2026/event/30006571026CB16D
 10:30pm | Descendants | Elsewhere | https://www.elsewhere.club/
 11:00pm | RNB vs SLOW JAMS – Brooklyn Loves RnB | Littlefield | https://littlefieldnyc.com/event/
@@ -150,14 +110,16 @@ Standing options: Dizzy's Club Late Night Session; Flatiron Wines Saturday tasti
 12:00pm | Fear and Desire + Kubrick Shorts | Museum of the Moving Image | https://movingimage.org/event/fear-and-desire-kubrick-shorts/
 2:00pm | Holiday Concert: Brahms Sextet in B-flat and Mozart Quintet in B-flat | Bargemusic | https://www.bargemusic.org/concert/holiday-concert-semplice-players/
 2:00pm | Holiday Concert: Opus 18, Beethoven and Brahms | Bargemusic | https://www.bargemusic.org/concert/holiday-concert-semplice-players/
+2:00pm | Maria Stuarda | Metropolitan Opera | https://www.metopera.org/calendar/
 2:00pm | Saigon | St. Ann's Warehouse | https://stannswarehouse.org/show/saigon-10/
-2:00pm | Tosca | Metropolitan Opera | https://www.metopera.org/calendar/
 3:00pm | Holiday Julbord 2026 at Björk | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/2026-12-13/2/
 3:00pm | Holiday Julbord 2026 with Björk | Björk Cafe & Bistro at Scandinavia House | https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/2026-12-13/2/
 4:00pm | Special Screening: Downtown 81 | New Museum | https://www.newmuseum.org/event/12-13-2026/
+5:00pm | Grains de Verre — New York Pop-Up | The Ned NoMad | Free | https://luma.com/iw1voeq2
 5:00pm | Pavel Kolesnikov & Samson Tsoy, Piano Four-Hands | The Frick Collection | https://www.frick.org/calendar
 6:00pm | Clint Coley | The Bell House | https://www.ticketmaster.com/clint-coley-brooklyn-new-york-12-13-2026/event/30006521DA7C97E1
 7:00pm | Sunshine Benzi | Elsewhere | https://www.elsewhere.club/
+7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
 7:00pm | Ulysses Owens, Jr. Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
 8:00pm | Dinner for One Presents: PRESENTS! | Littlefield | https://littlefieldnyc.com/event/
 9:00pm | Ralph Barbosa | The Bell House | https://www.ticketmaster.com/ralph-barbosa-brooklyn-new-york-12-13-2026/event/30006572EF43AEE9
@@ -167,6 +129,43 @@ all day | Made in Clay Holiday Sale | Greenwich House Pottery | https://greenwic
 all day | Marina Abramović: Balkan Erotic Epic | Park Avenue Armory, Drill Hall | https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/
 all day | Valtinho Anastácio | Zinc Bar | https://www.zincbar.com/event/valtinho-anastacio-84/
 Standing options: Guggenheim pay-what-you-wish; Pioneer Works Second Sundays; Studio Museum free Sunday; The Django; Whitney Free Second Sunday
+
+## Monday Dec 14
+11:00am | In-Person Vibrant Verbal Description Tour: Lefor-Openo | Poster House | https://posterhouse.org/event/in-person-vibrant-verbal-description-tour-lefor-openo/
+1:00pm | Exhibition Talk | "From Bronze to Gold: Experiencing Sienese Art" | The Frick Collection | https://www.frick.org/calendar
+5:00pm | City Island Oyster Reef | The Explorers Club | https://www.explorers.org/calendar-of-events/city-island-oyster-reef/
+5:30pm | Vince Giordano & The Nighthawks | Birdland Theater | $24.91 to $45.76 | https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks-7/
+7:00pm | Joe Block’s Holiday Extravaganza feat. vocalists Shabnam Abedi and Imani Rouselle | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:00pm | NIME: New Interfaces for Musical Expression | Littlefield | https://littlefieldnyc.com/event/
+8:00pm | Yunchan Lim, Piano | Carnegie Hall, Stern Auditorium | https://www.carnegiehall.org/events
+all day | April Varner’s Vocal Revue | Zinc Bar | https://www.zincbar.com/event/april-varners-vocal-revue-3/
+all day | Balkan Erotic Epic installation | Park Avenue Armory | https://www.armoryonpark.org/season-events/2026-season/installation-balkan-erotic-epic/
+all day | Marina Abramović: Balkan Erotic Epic | Park Avenue Armory, Drill Hall | https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/
+Standing options: The Django; Vanguard Jazz Orchestra
+
+## Tuesday Dec 15
+5:30pm | Vince Giordano & The Nighthawks | Birdland Theater | $24.91 to $45.76 | https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks-7/
+7:00pm | The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:30pm | How Nick Stole Christmas: A Christmas Comedy Cabaret | The Bell House | https://www.ticketmaster.com/how-nick-stole-christmas-a-christmas-brooklyn-new-york-12-15-2026/event/30006561EA8489C0
+7:30pm | Samson et Dalila | Metropolitan Opera | https://www.metopera.org/calendar/
+8:00pm | Once More, With Feeling: Live! 25th Anniversary Show | Littlefield | https://littlefieldnyc.com/event/
+all day | Balkan Erotic Epic installation | Park Avenue Armory | https://www.armoryonpark.org/season-events/2026-season/installation-balkan-erotic-epic/
+all day | Danton Boller Trio | Zinc Bar | https://www.zincbar.com/event/danton-boller-trio-4/
+all day | Marina Abramović: Balkan Erotic Epic | Park Avenue Armory, Drill Hall | https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/
+Standing options: Arturo O'Farrill Afro Latin Jazz Orchestra; Guggenheim pay-what-you-wish; The Django
+
+## Wednesday Dec 16
+7:00pm | Saigon | St. Ann's Warehouse | https://stannswarehouse.org/show/saigon-11/
+7:00pm | The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band | Dizzy's Club - Jazz at Lincoln Center | $24 | https://www.jazz.org/dizzys/
+7:30pm | Samson et Dalila | Metropolitan Opera | https://www.metopera.org/calendar/
+8:00pm | The Christmas Song Parody Competition | Littlefield | https://littlefieldnyc.com/event/
+all day | Balkan Erotic Epic installation | Park Avenue Armory | https://www.armoryonpark.org/season-events/2026-season/installation-balkan-erotic-epic/
+all day | Bryan Eng Trio | Zinc Bar | https://www.zincbar.com/event/bryan-eng-trio-3/
+all day | Marina Abramović: Balkan Erotic Epic | Park Avenue Armory, Drill Hall | https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/
+all day | Met Opera Under 40 night | Metropolitan Opera | $50 to $110 | https://www.metopera.org/
+all day | TJG Signature Series presents TYSHAWN SOREY | The Jazz Gallery | https://jazzgallery.org/calendar/tyshaw-sorey-dec-16-19-2026
+all day | William Hill III Trio | Zinc Bar | https://www.zincbar.com/event/william-hill-iii-trio-14/
+Standing options: The Django
 
 ## Tickets going on sale (next 30 days)
 Dec 15 | Frick Jan to May concerts on sale | https://www.frick.org/programs/concerts

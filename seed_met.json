@@ -1,161 +1,5 @@
 [
  {
-  "title": "La Bohème",
-  "start": "2026-09-25T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-09-27T15:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-01T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-03T20:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-07T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-09T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-10T13:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-15T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-16T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-22T19:30:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-24T20:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-28T20:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2026-10-31T13:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
   "title": "Tosca",
   "start": "2026-11-01T15:00:00-05:00",
   "category": "opera_classical",
@@ -228,19 +72,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2026-11-24T19:30:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
+  "title": "Tosca",
   "start": "2026-11-27T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -252,19 +84,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2026-11-28T20:00:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-01T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -276,19 +96,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2026-12-03T19:30:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-05T12:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -300,19 +108,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2026-12-05T20:00:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-06T15:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -324,7 +120,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Maria Stuarda",
+  "title": "Samson et Dalila",
   "start": "2026-12-08T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -336,7 +132,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-09T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -348,19 +144,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2026-12-10T19:30:00-05:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "Tosca",
+  "title": "Maria Stuarda",
   "start": "2026-12-11T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -372,7 +156,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-12T13:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -384,7 +168,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Maria Stuarda",
+  "title": "Samson et Dalila",
   "start": "2026-12-12T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -396,7 +180,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Maria Stuarda",
   "start": "2026-12-13T14:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -408,7 +192,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Maria Stuarda",
+  "title": "Samson et Dalila",
   "start": "2026-12-15T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -420,7 +204,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-16T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -432,7 +216,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Maria Stuarda",
   "start": "2026-12-17T19:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -444,7 +228,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Maria Stuarda",
+  "title": "Samson et Dalila",
   "start": "2026-12-18T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -456,7 +240,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Maria Stuarda",
   "start": "2026-12-19T13:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -468,7 +252,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-19T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -480,7 +264,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Maria Stuarda",
   "start": "2026-12-20T14:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -492,7 +276,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Samson et Dalila",
   "start": "2026-12-22T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -504,7 +288,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
+  "title": "Tosca",
   "start": "2026-12-23T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -516,7 +300,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Die Zauberflote Reduction",
   "start": "2026-12-24T12:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -528,7 +312,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Die Zauberflote Reduction",
   "start": "2026-12-26T12:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -540,7 +324,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Die Zauberflote Reduction",
   "start": "2026-12-26T18:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -552,7 +336,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Die Zauberflote Reduction",
   "start": "2026-12-28T11:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -564,7 +348,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Tosca",
+  "title": "Die Zauberflote Reduction",
   "start": "2026-12-30T12:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -924,7 +708,19 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
+  "start": "2027-03-09T20:00:00-05:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
   "start": "2027-03-11T19:30:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -936,7 +732,19 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
+  "start": "2027-03-13T13:00:00-05:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
   "start": "2027-03-13T20:00:00-05:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -948,7 +756,7 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
   "start": "2027-03-16T19:30:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -960,7 +768,19 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
+  "start": "2027-03-17T19:30:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
   "start": "2027-03-20T13:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -972,7 +792,19 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
+  "start": "2027-03-20T20:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
   "start": "2027-03-22T20:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -984,7 +816,19 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
+  "start": "2027-03-25T19:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
   "start": "2027-03-27T20:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -996,7 +840,19 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
+  "start": "2027-03-29T19:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
   "start": "2027-04-01T19:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
@@ -1008,8 +864,56 @@
   "origin": "met_opera"
  },
  {
-  "title": "Silent Night",
+  "title": "Aida",
+  "start": "2027-04-02T19:30:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
   "start": "2027-04-03T20:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-04-06T19:30:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-04-09T19:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-04-10T12:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1032,8 +936,8 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2027-04-16T19:00:00-04:00",
+  "title": "Aida",
+  "start": "2027-04-13T19:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1044,8 +948,8 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2027-04-17T13:00:00-04:00",
+  "title": "Aida",
+  "start": "2027-04-15T19:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1068,6 +972,18 @@
   "origin": "met_opera"
  },
  {
+  "title": "Aida",
+  "start": "2027-04-18T15:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
   "title": "Otello",
   "start": "2027-04-20T19:00:00-04:00",
   "category": "opera_classical",
@@ -1080,8 +996,8 @@
   "origin": "met_opera"
  },
  {
-  "title": "La Bohème",
-  "start": "2027-04-22T19:00:00-04:00",
+  "title": "Aida",
+  "start": "2027-04-23T19:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1094,30 +1010,6 @@
  {
   "title": "Otello",
   "start": "2027-04-24T13:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2027-04-24T20:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2027-04-25T15:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1142,18 +1034,6 @@
  {
   "title": "Otello",
   "start": "2027-04-28T19:00:00-04:00",
-  "category": "opera_classical",
-  "url": "https://www.metopera.org/calendar/",
-  "cost_text": "Not stated",
-  "venue": "Metropolitan Opera",
-  "address": "30 Lincoln Center Plaza, New York, NY",
-  "neighborhood": "Lincoln Square",
-  "source_id": "seed",
-  "origin": "met_opera"
- },
- {
-  "title": "La Bohème",
-  "start": "2027-04-29T19:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1260,8 +1140,32 @@
   "origin": "met_opera"
  },
  {
+  "title": "Aida",
+  "start": "2027-05-15T20:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
   "title": "Tosca",
   "start": "2027-05-18T19:30:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-05-22T13:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
@@ -1286,6 +1190,66 @@
  {
   "title": "Tosca",
   "start": "2027-05-27T19:30:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-05-28T19:30:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-05-30T15:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-06-04T19:30:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-06-06T15:00:00-04:00",
+  "category": "opera_classical",
+  "url": "https://www.metopera.org/calendar/",
+  "cost_text": "Not stated",
+  "venue": "Metropolitan Opera",
+  "address": "30 Lincoln Center Plaza, New York, NY",
+  "neighborhood": "Lincoln Square",
+  "source_id": "seed",
+  "origin": "met_opera"
+ },
+ {
+  "title": "Aida",
+  "start": "2027-06-12T20:00:00-04:00",
   "category": "opera_classical",
   "url": "https://www.metopera.org/calendar/",
   "cost_text": "Not stated",
