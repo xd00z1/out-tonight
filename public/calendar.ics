@@ -7,19 +7,8 @@ X-WR-CALNAME:NYC culture picks
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:54ade73f04affd45@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261214
-SUMMARY:GHP Artists Exhibition 2026
-DESCRIPTION:Cost: Not stated\nhttps://greenwichhouse.org/event/ghp-artists-
- exhibition-2026/
-LOCATION:16 Jones Street\, New York\, NY
-URL:https://greenwichhouse.org/event/ghp-artists-exhibition-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:ba8acb9680eb9eb9@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marina Abramović: Balkan Erotic Epic
@@ -31,19 +20,8 @@ URL:https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-ep
  ic/
 END:VEVENT
 BEGIN:VEVENT
-UID:d4309fef1af81300@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261211
-SUMMARY:Design
-DESCRIPTION:Cost: Not stated\nhttps://www.christies.com/en/auction/auction-
- 31153
-LOCATION:Christie's\, New York
-URL:https://www.christies.com/en/auction/auction-31153
-END:VEVENT
-BEGIN:VEVENT
 UID:19359a501a4fc015@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261220
 SUMMARY:Balkan Erotic Epic installation
@@ -55,1147 +33,8 @@ URL:https://www.armoryonpark.org/season-events/2026-season/installation-bal
  kan-erotic-epic/
 END:VEVENT
 BEGIN:VEVENT
-UID:205cc59de298119f@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T000000Z
-DTEND:20261210T020000Z
-SUMMARY:Ulysses Owens\, Jr. Big Band
-DESCRIPTION:Cost: $24\nhttps://www.jazz.org/dizzys/
-LOCATION:Broadway at 60th Street\, New York
-URL:https://www.jazz.org/dizzys/
-END:VEVENT
-BEGIN:VEVENT
-UID:693a20daa895786a@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Louis and Nicole Cane: A Poetic World
-DESCRIPTION:Cost: Not stated\nhttps://www.christies.com/en/auction/auction-
- 31703
-LOCATION:Christie's\, New York
-URL:https://www.christies.com/en/auction/auction-31703
-END:VEVENT
-BEGIN:VEVENT
-UID:0b0cfa535206491e@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Axel Tosca’s Cuban Jam
-DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/axel-toscas-cub
- an-jam-51/
-LOCATION:Zinc Bar
-URL:https://www.zincbar.com/event/axel-toscas-cuban-jam-51/
-END:VEVENT
-BEGIN:VEVENT
-UID:7e966b69cc91b0bd@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:WUNDERBAR! Stories from Austria
-DESCRIPTION:Cost: Not stated\nhttps://acfny.org/event/wunderbar/
-LOCATION:Austrian Cultural Forum
-URL:https://acfny.org/event/wunderbar/
-END:VEVENT
-BEGIN:VEVENT
-UID:68047929dc39029a@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:TIFFANY Featuring Works from The Gluck Collection
-DESCRIPTION:Cost: Not stated\nhttps://www.christies.com/en/auction/auction-
- 31154
-LOCATION:Christie's\, New York
-URL:https://www.christies.com/en/auction/auction-31154
-END:VEVENT
-BEGIN:VEVENT
-UID:76b7bda29189af6f@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T140000Z
-DTEND:20261210T150000Z
-SUMMARY:Member Mornings
-DESCRIPTION:Cost: Not stated\nhttps://posterhouse.org/event/member-mornings
- -9/
-LOCATION:Poster House
-URL:https://posterhouse.org/event/member-mornings-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:dfa79e1cd03d77d4@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T210000Z
-DTEND:20261210T210000Z
-SUMMARY:Jim Henson Exhibition Guided Tours
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/30518/2026-12-1
- 0/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/30518/2026-12-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:ac2a24deff0df01b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T220000Z
-DTEND:20261210T230000Z
-SUMMARY:Docent Tour: Günther Kieser’s Music Posters
-DESCRIPTION:Cost: Free\nhttps://posterhouse.org/event/docent-tour-gunther-k
- iesers-music-posters/
-LOCATION:Poster House
-URL:https://posterhouse.org/event/docent-tour-gunther-kiesers-music-posters
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:e4ff780ce52119af@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T220000Z
-DTEND:20261210T220000Z
-SUMMARY:MoMI LAB Public Tours
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/momi-lab-public
- -tours/2026-12-10/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/momi-lab-public-tours/2026-12-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:95caaada73e05412@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T230000Z
-DTEND:20261211T030000Z
-SUMMARY:Artifice: Operating Conditions
-DESCRIPTION:Cost: $43.55\nhttps://luma.com/os7vnojb
-LOCATION:Onassis ONX\, New York
-URL:https://luma.com/os7vnojb
-END:VEVENT
-BEGIN:VEVENT
-UID:338cc77aa17f0f73@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T230000Z
-DTEND:20261211T040000Z
-SUMMARY:Double Diamond x Designers & Machines
-DESCRIPTION:Cost: Free\nhttps://luma.com/double-diamond-dec-2026
-LOCATION:New York
-URL:https://luma.com/double-diamond-dec-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:d8ad215118f8ddc6@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T230000Z
-DTEND:20261211T030000Z
-SUMMARY:The Explorers Club Holiday Party
-DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
- the-explorers-club-holiday-party-2026/
-LOCATION:The Explorers Club
-URL:https://www.explorers.org/calendar-of-events/the-explorers-club-holiday
- -party-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:02764841661eb8e2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T230000Z
-DTEND:20261211T010000Z
-SUMMARY:Comedy Mob Presents: The Lineup
-DESCRIPTION:Cost: Free\nhttps://newyorkcomedyclub.com/events/comedy-mob-pre
- sents-the-lineup-2026-12-10180000
-LOCATION: 241 East 24th Street\, New York
-URL:https://newyorkcomedyclub.com/events/comedy-mob-presents-the-lineup-202
- 6-12-10180000
-END:VEVENT
-BEGIN:VEVENT
-UID:d75a63eee03c23c3@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T230000Z
-DTEND:20261211T030000Z
-SUMMARY:Save the Date – The Explorers Club Holiday Party
-DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
- the-explorers-club-holiday-party-2026/
-LOCATION:The Explorers Club
-URL:https://www.explorers.org/calendar-of-events/the-explorers-club-holiday
- -party-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:dab76c8d10def3a7@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261210T233000Z
-DTEND:20261211T010000Z
-SUMMARY:Weirdo Night on the Bowery
-DESCRIPTION:Cost: Not stated\nhttps://www.newmuseum.org/event/12-10-2026/
-LOCATION:New Museum
-URL:https://www.newmuseum.org/event/12-10-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:4340c90cc015fee4@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T000000Z
-DTEND:20261211T020000Z
-SUMMARY:Ulysses Owens\, Jr. Big Band
-DESCRIPTION:Cost: $24\nhttps://www.jazz.org/dizzys/
-LOCATION:Broadway at 60th Street\, New York
-URL:https://www.jazz.org/dizzys/
-END:VEVENT
-BEGIN:VEVENT
-UID:d786999078391872@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T000000Z
-DTEND:20261211T032000Z
-SUMMARY:Saigon
-DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/saigon-7/
-LOCATION:St. Ann's Warehouse
-URL:https://stannswarehouse.org/show/saigon-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:9062ed23206687e5@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T003000Z
-DTEND:20261211T023000Z
-SUMMARY:Judah Friedlander\, Daniel Geneen\, Caroline Hanes
-DESCRIPTION:Cost: Free\nhttps://newyorkcomedyclub.com/events/judah-friedlan
- der-daniel-geneen-caroline-hanes
-LOCATION:236 W 78th Street\, New York
-URL:https://newyorkcomedyclub.com/events/judah-friedlander-daniel-geneen-ca
- roline-hanes
-END:VEVENT
-BEGIN:VEVENT
-UID:997533b2d3ec04cd@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T003000Z
-DTEND:20261211T023000Z
-SUMMARY:Jack Shep presents: Wanting to be Cool\, Having to be Funny
-DESCRIPTION:Cost: Not stated\nhttps://www.ticketmaster.com/jack-shep-presen
- ts-wanting-to-be-brooklyn-new-york-12-10-2026/event/300065524BE1A51B
-LOCATION:149 7th Street\, Brooklyn
-URL:https://www.ticketmaster.com/jack-shep-presents-wanting-to-be-brooklyn-
- new-york-12-10-2026/event/300065524BE1A51B
-END:VEVENT
-BEGIN:VEVENT
-UID:0049e3c56b4a080e@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T032500Z
-DTEND:20261211T052500Z
-SUMMARY:Erin Jackson\, Jatty Robinson\, Samantha Santos\, Carmen Lagala
-DESCRIPTION:Cost: $15.00\nhttps://newyorkcomedyclub.com/events/erin-jackson
- -jatty-robinson-samantha-santos-carmen-lagala
-LOCATION:85 East 4th Street\, New York
-URL:https://newyorkcomedyclub.com/events/erin-jackson-jatty-robinson-samant
- ha-santos-carmen-lagala
-END:VEVENT
-BEGIN:VEVENT
-UID:35acd464d6657943@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T033000Z
-DTEND:20261211T053000Z
-SUMMARY:Ian Fidance\, Jack Finnegan\, Ashton Womack\, Ariel Elias\, Jason C
- hoi
-DESCRIPTION:Cost: $15.00\nhttps://newyorkcomedyclub.com/events/ian-fidance-
- jack-finnegan-ashton-womack-ariel-elias-jason-choi
-LOCATION: 241 East 24th Street\, New York
-URL:https://newyorkcomedyclub.com/events/ian-fidance-jack-finnegan-ashton-w
- omack-ariel-elias-jason-choi
-END:VEVENT
-BEGIN:VEVENT
-UID:3d7224602948425b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Sabeth Pérez - Peripheral Visions
-DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/sabeth-perez
- -dec-11-2026
-LOCATION:The Jazz Gallery
-URL:https://jazzgallery.org/calendar/sabeth-perez-dec-11-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:aa8f07e7a5115fa1@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:The Anthony Bolden Quintet
-DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/the-anthony-bol
- den-quintet-3/
-LOCATION:Zinc Bar
-URL:https://www.zincbar.com/event/the-anthony-bolden-quintet-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:88a88e70d8770944@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:The Anthony Bolden Quartet
-DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/the-anthony-bol
- den-quartet-3/
-LOCATION:Zinc Bar
-URL:https://www.zincbar.com/event/the-anthony-bolden-quartet-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:a7feb67bdfe10162@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Santi Debriano’s Bembe Arktet
-DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/santi-debrianos
- -bembe-arktet-5/
-LOCATION:Zinc Bar
-URL:https://www.zincbar.com/event/santi-debrianos-bembe-arktet-5/
-END:VEVENT
-BEGIN:VEVENT
-UID:c4c63a96d2dbe7be@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Met Opera Under 40 night
-DESCRIPTION:Wine and food before the opera\nCost: $50 to $110\nhttps://www.
- metopera.org/
-LOCATION:Metropolitan Opera
-URL:https://www.metopera.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:28660d50f4b1f7f9@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T180000Z
-DTEND:20261211T181500Z
-SUMMARY:Exhibition Talk | "Whistler & The Thames"
-DESCRIPTION:Cost: Not stated\nhttps://www.frick.org/calendar
-LOCATION:1 E 70th St\, New York\, NY
-URL:https://www.frick.org/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:99496369d2a46ef2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T180000Z
-DTEND:20261211T193000Z
-SUMMARY:Manus Fellow Event | Tea Time Showdown
-DESCRIPTION:Cost: Free\nhttps://luma.com/xle15mzd
-LOCATION:New York
-URL:https://luma.com/xle15mzd
-END:VEVENT
-BEGIN:VEVENT
-UID:a7cb1080bb2c8f78@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T190000Z
-DTEND:20261211T190000Z
-SUMMARY:Phone-Free Friday
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/phone-free-frid
- ay-2/2026-12-11/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/phone-free-friday-2/2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:069d245b28042e81@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T210000Z
-DTEND:20261211T230000Z
-SUMMARY:Denim Reborn | Upcycling Workshop with Estonian Design House
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/denim-
- reborn-upcycling-workshop-with-estonian-design-house/
-LOCATION:Scandinavia House
-URL:https://www.scandinaviahouse.org/event/denim-reborn-upcycling-workshop-
- with-estonian-design-house/
-END:VEVENT
-BEGIN:VEVENT
-UID:84a5bc3a73a26a9b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T213000Z
-DTEND:20261211T233000Z
-SUMMARY:Rush Hour Performance | A Caspian Concert \, View Details
-DESCRIPTION:Cost: Free\nhttps://www.juilliard.edu/event/191296/rush-hour-pe
- rformance-caspian-concert
-LOCATION:Juilliard Station
-URL:https://www.juilliard.edu/event/191296/rush-hour-performance-caspian-co
- ncert
-END:VEVENT
-BEGIN:VEVENT
-UID:7865ce8fb1112782@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T220000Z
-DTEND:20261212T000000Z
-SUMMARY:Grains de Verre — New York Pop-Up
-DESCRIPTION:Cost: Free\nhttps://luma.com/iw1voeq2
-LOCATION:The Ned NoMad\, New York
-URL:https://luma.com/iw1voeq2
-END:VEVENT
-BEGIN:VEVENT
-UID:a3beccf6cb1d31e0@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T220000Z
-DTEND:20261211T230000Z
-SUMMARY:Visita Guiada en Español: Diseñados para ser Rojos
-DESCRIPTION:Cost: Free\nhttps://posterhouse.org/event/visita-guiada-en-espa
- nol-disenados-para-ser-rojos-3/
-LOCATION:Poster House
-URL:https://posterhouse.org/event/visita-guiada-en-espanol-disenados-para-s
- er-rojos-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:8f880bb5392fbbbf@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T220000Z
-DTEND:20261212T013000Z
-SUMMARY:Saving Marion Island’s Seabirds
-DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
- saving-marion-islands-seabirds/
-LOCATION:The Explorers Club
-URL:https://www.explorers.org/calendar-of-events/saving-marion-islands-seab
- irds/
-END:VEVENT
-BEGIN:VEVENT
-UID:49708e8498ed7bcd@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T223000Z
-DTEND:20261212T003000Z
-SUMMARY:Matthew Schultheis\, Composition Lecture Performance \, View Detail
- s
-DESCRIPTION:Cost: Free\nhttps://www.juilliard.edu/event/189141/matthew-schu
- ltheis-composition-lecture-performance
-LOCATION:Juilliard\, Morse Hall
-URL:https://www.juilliard.edu/event/189141/matthew-schultheis-composition-l
- ecture-performance
-END:VEVENT
-BEGIN:VEVENT
-UID:1cc9f89c3365fa82@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T230000Z
-DTEND:20261212T010000Z
-SUMMARY:Rush Hour Performance | Brahms: Handel Variations and Violin Sonata
-  No. 2 \, View Details
-DESCRIPTION:Cost: Free\nhttps://www.juilliard.edu/event/191451/rush-hour-pe
- rformance-brahms-handel-variations-and-violin-sonata-no-2
-LOCATION:Juilliard Station
-URL:https://www.juilliard.edu/event/191451/rush-hour-performance-brahms-han
- del-variations-and-violin-sonata-no-2
-END:VEVENT
-BEGIN:VEVENT
-UID:e886069cd9643105@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T230000Z
-DTEND:20261212T003000Z
-SUMMARY:The Blues Went Everywhere: Günther Kieser & Black American Music A
- broad
-DESCRIPTION:Cost: Free\nhttps://posterhouse.org/event/the-blues-went-everyw
- here-gunther-kieser-black-american-music-abroad/
-LOCATION:Poster House
-URL:https://posterhouse.org/event/the-blues-went-everywhere-gunther-kieser-
- black-american-music-abroad/
-END:VEVENT
-BEGIN:VEVENT
-UID:00f72a8dd87b99eb@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T230000Z
-DTEND:20261212T010000Z
-SUMMARY:Kevin Dombrowski\, Cab Washington\, Marc Theobald\, Luisa Lange\, S
- hivani Dave\, Jason King
-DESCRIPTION:Cost: $25.00\nhttps://newyorkcomedyclub.com/events/kevin-dombro
- wski-cab-washington-marc-theobald-luisa-lange-shivani-dave-jason-king
-LOCATION:85 East 4th Street\, New York
-URL:https://newyorkcomedyclub.com/events/kevin-dombrowski-cab-washington-ma
- rc-theobald-luisa-lange-shivani-dave-jason-king
-END:VEVENT
-BEGIN:VEVENT
-UID:0dedeb67a975d5c5@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T231500Z
-DTEND:20261212T011500Z
-SUMMARY:Judah Friedlander\, Sarah Cooper\, Josh Gondelman\, Will Purpura
-DESCRIPTION:Cost: $20.00\nhttps://newyorkcomedyclub.com/events/judah-friedl
- ander-sarah-cooper-josh-gondelman-will-purpura
-LOCATION:236 W 78th Street\, New York
-URL:https://newyorkcomedyclub.com/events/judah-friedlander-sarah-cooper-jos
- h-gondelman-will-purpura
-END:VEVENT
-BEGIN:VEVENT
-UID:0c5ede906f8d8a72@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T233000Z
-DTEND:20261211T233000Z
-SUMMARY:2001: A Space Odyssey + Kubrick Rarities
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/2001-a-space-od
- yssey-2026/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/2001-a-space-odyssey-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:3d9d2b9f127b48a8@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261211T233000Z
-DTEND:20261211T233000Z
-SUMMARY:2001: A Space Odyssey
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/2001-a-space-od
- yssey-2026/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/2001-a-space-odyssey-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:24de6dca8a8e1e1f@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T000000Z
-DTEND:20261212T032000Z
-SUMMARY:Saigon
-DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/saigon-8/
-LOCATION:St. Ann's Warehouse
-URL:https://stannswarehouse.org/show/saigon-8/
-END:VEVENT
-BEGIN:VEVENT
-UID:823c73cbdad27b53@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T000000Z
-DTEND:20261212T033000Z
-SUMMARY:Scenic Route Presents: Mark William Lewis\, Slauson Malone 1\, Oper
- elly +more
-DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
-LOCATION:Elsewhere
-URL:https://www.elsewhere.club/
-END:VEVENT
-BEGIN:VEVENT
-UID:fd48b2bcb1f58116@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:Maria Stuarda
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:982850f4d91920f2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T010000Z
-DTEND:20261212T030000Z
-SUMMARY:A Drinking Game NYC: The Muppet Christmas Carol
-DESCRIPTION:Cost: Not stated\nhttps://www.ticketmaster.com/a-drinking-game-
- nyc-the-muppet-brooklyn-new-york-12-11-2026/event/3000655EE6AAB899
-LOCATION:149 7th Street\, Brooklyn
-URL:https://www.ticketmaster.com/a-drinking-game-nyc-the-muppet-brooklyn-ne
- w-york-12-11-2026/event/3000655EE6AAB899
-END:VEVENT
-BEGIN:VEVENT
-UID:b3631cc6c75d93a4@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T020000Z
-DTEND:20261212T060000Z
-SUMMARY:Chatroom: bloodsports (DJ Set ) - Free w/ RSVP
-DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
-LOCATION:Elsewhere
-URL:https://www.elsewhere.club/
-END:VEVENT
-BEGIN:VEVENT
-UID:6247c1cf8be45ad3@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T033000Z
-DTEND:20261212T070000Z
-SUMMARY:Scenic Route After Party DJ sets by: Deer Park b2b Waxse\, Windy500
-  + more
-DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
-LOCATION:Elsewhere
-URL:https://www.elsewhere.club/
-END:VEVENT
-BEGIN:VEVENT
-UID:a2458f5f84b631d0@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T033000Z
-DTEND:20261212T090000Z
-SUMMARY:Only Fire + guests TBA
-DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
-LOCATION:Elsewhere
-URL:https://www.elsewhere.club/
-END:VEVENT
-BEGIN:VEVENT
-UID:d35cd22077f29d8b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T040000Z
-DTEND:20261212T060000Z
-SUMMARY:DETTY DECEMBER BK – Brooklyn’s Biggest Afrobeats & Amapiano Par
- ty
-DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
-LOCATION:Littlefield
-URL:https://littlefieldnyc.com/event/
-END:VEVENT
-BEGIN:VEVENT
-UID:ce8092d30bebc45f@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Lawrence Fields "Supersonic Trio"
-DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/lawrence-fie
- lds-dec-12-2026
-LOCATION:The Jazz Gallery
-URL:https://jazzgallery.org/calendar/lawrence-fields-dec-12-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:4bd3e5769127346b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:Made in Clay Holiday Sale
-DESCRIPTION:Cost: Not stated\nhttps://greenwichhouse.org/event/made-in-clay
- -holiday-sale-2026/
-LOCATION:16 Jones Street\, New York\, NY
-URL:https://greenwichhouse.org/event/made-in-clay-holiday-sale-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:d9a0bad8dd471e47@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:Saturday Science for Students
-DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
- saturday-science-for-students-18/
-LOCATION:The Explorers Club
-URL:https://www.explorers.org/calendar-of-events/saturday-science-for-stude
- nts-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:806fcad88ce7d2cf@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T150000Z
-DTEND:20261212T163000Z
-SUMMARY:Explorer Cubs with Joseph Yoon
-DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
- explorer-cubs-with-joseph-yoon/
-LOCATION:The Explorers Club
-URL:https://www.explorers.org/calendar-of-events/explorer-cubs-with-joseph-
- yoon/
-END:VEVENT
-BEGIN:VEVENT
-UID:f75edbb6df0e72d4@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T160000Z
-DTEND:20261212T180000Z
-SUMMARY:4.2 Miles for Jacky #JackysRun
-DESCRIPTION:Cost: Free\nhttps://luma.com/kxhq11no
-LOCATION:New York
-URL:https://luma.com/kxhq11no
-END:VEVENT
-BEGIN:VEVENT
-UID:97e363d61c4bcd6a@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T170000Z
-DTEND:20261212T180000Z
-SUMMARY:Holiday Julbord 2026 with Björk
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/holida
- y-julbord-2026-at-bjork/2026-12-12/3/
-LOCATION:58 Park Ave\, New York\, NY
-URL:https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/20
- 26-12-12/3/
-END:VEVENT
-BEGIN:VEVENT
-UID:a703d30a3ddc47d8@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T170000Z
-DTEND:20261212T200000Z
-SUMMARY:Fischersund Meet & Greet | Holidays at the Shop
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/fische
- rsund-meet-greet-holidays-at-the-shop/
-LOCATION:Scandinavia House
-URL:https://www.scandinaviahouse.org/event/fischersund-meet-greet-holidays-
- at-the-shop/
-END:VEVENT
-BEGIN:VEVENT
-UID:d73a5428fecdcbf2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T170000Z
-DTEND:20261212T180000Z
-SUMMARY:Holiday Julbord 2026 at Björk
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/holida
- y-julbord-2026-at-bjork/2026-12-12/3/
-LOCATION:58 Park Ave\, New York\, NY
-URL:https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/20
- 26-12-12/3/
-END:VEVENT
-BEGIN:VEVENT
-UID:ef7db42b521f2f4d@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T173000Z
-DTEND:20261212T193000Z
-SUMMARY:Pre-College String Orchestra Conducted by Nico Olarte-Hayes \, View
-  Details
-DESCRIPTION:Cost: Free\nhttps://www.juilliard.edu/event/186991/pre-college-
- string-orchestra-conducted-nico-olarte-hayes
-LOCATION:Juilliard\, Paul Hall
-URL:https://www.juilliard.edu/event/186991/pre-college-string-orchestra-con
- ducted-nico-olarte-hayes
-END:VEVENT
-BEGIN:VEVENT
-UID:98f6a36b8303dd8b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T180000Z
-DTEND:20261212T200000Z
-SUMMARY:Juilliard Drama Presents "The Learned Ladies" \, View Details
-DESCRIPTION:Cost: Not stated\nhttps://www.juilliard.edu/event/185576/juilli
- ard-drama-presents-learned-ladies
-LOCATION:Stephanie P. McClelland Theater
-URL:https://www.juilliard.edu/event/185576/juilliard-drama-presents-learned
- -ladies
-END:VEVENT
-BEGIN:VEVENT
-UID:a2a8e1986174ff3c@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T180000Z
-DTEND:20261212T180000Z
-SUMMARY:It’s a Wonderful Life 80th Anniversary + Book Event
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/its-a-wonderful
- -life-80th-anniversary/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/its-a-wonderful-life-80th-anniversary/
-END:VEVENT
-BEGIN:VEVENT
-UID:7ed059d40f3b97be@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T180000Z
-DTEND:20261212T200000Z
-SUMMARY:Samson et Dalila
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:4c13a6805ca825a0@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T180500Z
-DTEND:20261212T200500Z
-SUMMARY:Pre-College Piano Performance Forum \, View Details
-DESCRIPTION:Cost: Free\nhttps://www.juilliard.edu/event/187606/pre-college-
- piano-performance-forum
-LOCATION:Juilliard\, Morse Hall
-URL:https://www.juilliard.edu/event/187606/pre-college-piano-performance-fo
- rum
-END:VEVENT
-BEGIN:VEVENT
-UID:f091887525fc1517@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T190000Z
-DTEND:20261212T190000Z
-SUMMARY:Pictures of Ghosts
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/pictures-of-gho
- sts-2026/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/pictures-of-ghosts-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:9acb1ca440b31b47@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T190000Z
-DTEND:20261212T190000Z
-SUMMARY:Holiday Concert: Brahms Sextet in B-flat and Mozart Quintet in B-fl
- at
-DESCRIPTION:Cost: Not stated\nhttps://www.bargemusic.org/concert/holiday-co
- ncert-2/
-LOCATION:NY
-URL:https://www.bargemusic.org/concert/holiday-concert-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:4dd1262cc10ba25c@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T190000Z
-DTEND:20261212T220000Z
-SUMMARY:Bookmaking | Workshop with Asf Fellow Marja Saleva
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/bookma
- king-workshop-with-asf-fellow-marja-saleva/
-LOCATION:58 Park Avenue\, New York\, NY
-URL:https://www.scandinaviahouse.org/event/bookmaking-workshop-with-asf-fel
- low-marja-saleva/
-END:VEVENT
-BEGIN:VEVENT
-UID:fca100482b686785@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T190000Z
-DTEND:20261212T190000Z
-SUMMARY:Holiday Concert: Opus 18\, Beethoven and Brahms
-DESCRIPTION:Cost: Not stated\nhttps://www.bargemusic.org/concert/holiday-co
- ncert-2/
-LOCATION:NY
-URL:https://www.bargemusic.org/concert/holiday-concert-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:548661618520f27f@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T200000Z
-DTEND:20261212T230000Z
-SUMMARY:Sky Studio: Large Array
-DESCRIPTION:Cost: Not stated\nhttps://www.newmuseum.org/event/12-12-2026-2/
-LOCATION:New Museum
-URL:https://www.newmuseum.org/event/12-12-2026-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:9f31d6d1d505d71c@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T200000Z
-DTEND:20261212T213000Z
-SUMMARY:No Free Lunch: Towards an Electronic Commons
-DESCRIPTION:Cost: Not stated\nhttps://www.newmuseum.org/event/12-12-2026/
-LOCATION:New Museum
-URL:https://www.newmuseum.org/event/12-12-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:1eeffe0caeb9cfbb@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T210000Z
-DTEND:20261212T230000Z
-SUMMARY:Jatty Robinson\, Kevin Dombrowski\, Jonathan Van Halem\, Shivani Da
- ve
-DESCRIPTION:Cost: $20.00\nhttps://newyorkcomedyclub.com/events/jatty-robins
- on-kevin-dombrowski-jonathan-van-halem-shivani-dave
-LOCATION:236 W 78th Street\, New York
-URL:https://newyorkcomedyclub.com/events/jatty-robinson-kevin-dombrowski-jo
- nathan-van-halem-shivani-dave
-END:VEVENT
-BEGIN:VEVENT
-UID:7ce250bb5fadf4ca@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
-SUMMARY:Jesse Eigner\, Oscar Aydin\, Meka Mo\, Nick Smith
-DESCRIPTION:Cost: $20.00\nhttps://newyorkcomedyclub.com/events/jesse-eigner
- -oscar-aydin-meka-mo-nick-smith
-LOCATION: 241 East 24th Street\, New York
-URL:https://newyorkcomedyclub.com/events/jesse-eigner-oscar-aydin-meka-mo-n
- ick-smith
-END:VEVENT
-BEGIN:VEVENT
-UID:ebdf5dbad0931c88@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T220000Z
-DTEND:20261212T230000Z
-SUMMARY:Holiday Concert
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/holida
- y-concert-5/2026-12-12/
-LOCATION:58 Park Avenue\, New York\, NY
-URL:https://www.scandinaviahouse.org/event/holiday-concert-5/2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:06d86b596901e5bc@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261212T230000Z
-DTEND:20261213T013000Z
-SUMMARY:Rules to Live By – With Jimmy Chin
-DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
- rules-to-live-by-with-jimmy-chin/
-LOCATION:The Explorers Club
-URL:https://www.explorers.org/calendar-of-events/rules-to-live-by-with-jimm
- y-chin/
-END:VEVENT
-BEGIN:VEVENT
-UID:e30d2f74e4b59510@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T000000Z
-DTEND:20261213T032000Z
-SUMMARY:Saigon
-DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/saigon-9/
-LOCATION:St. Ann's Warehouse
-URL:https://stannswarehouse.org/show/saigon-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:264378228e488ba2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T000000Z
-DTEND:20261213T033000Z
-SUMMARY:Lip Critic & the House of 1\,000 Drums
-DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
-LOCATION:Elsewhere
-URL:https://www.elsewhere.club/
-END:VEVENT
-BEGIN:VEVENT
-UID:cedb222a1dec0f23@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T003000Z
-DTEND:20261213T023000Z
-SUMMARY:Emily Wilson & Friends
-DESCRIPTION:Cost: Not stated\nhttps://www.ticketmaster.com/emily-wilson-fri
- ends-brooklyn-new-york-12-12-2026/event/300065591374DA44
-LOCATION:149 7th Street\, Brooklyn
-URL:https://www.ticketmaster.com/emily-wilson-friends-brooklyn-new-york-12-
- 12-2026/event/300065591374DA44
-END:VEVENT
-BEGIN:VEVENT
-UID:5b95d510bbb9ea8e@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:Daniil Trifonov\, Piano
-DESCRIPTION:Handel Suite No. 5 in E Major\, HWV 430 + 9 more\nCost: Not sta
- ted\nhttps://www.carnegiehall.org/events
-LOCATION:881 Seventh Ave\, New York\, NY
-URL:https://www.carnegiehall.org/events
-END:VEVENT
-BEGIN:VEVENT
-UID:40e066787af3362a@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T024500Z
-DTEND:20261213T044500Z
-SUMMARY:The Bell House Stand Up Showcase
-DESCRIPTION:Cost: Not stated\nhttps://www.ticketmaster.com/the-bell-house-s
- tand-up-showcase-brooklyn-new-york-12-12-2026/event/30006571026CB16D
-LOCATION:149 7th Street\, Brooklyn
-URL:https://www.ticketmaster.com/the-bell-house-stand-up-showcase-brooklyn-
- new-york-12-12-2026/event/30006571026CB16D
-END:VEVENT
-BEGIN:VEVENT
-UID:bf721e7b27a1a9f6@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T033000Z
-DTEND:20261213T100000Z
-SUMMARY:Descendants
-DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
-LOCATION:Elsewhere
-URL:https://www.elsewhere.club/
-END:VEVENT
-BEGIN:VEVENT
-UID:065b8fd34f14f842@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T040000Z
-DTEND:20261213T060000Z
-SUMMARY:RNB vs SLOW JAMS – Brooklyn Loves RnB
-DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
-LOCATION:Littlefield
-URL:https://littlefieldnyc.com/event/
-END:VEVENT
-BEGIN:VEVENT
-UID:030c4a41cd771c3c@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Valtinho Anastácio
-DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/valtinho-anasta
- cio-84/
-LOCATION:Zinc Bar
-URL:https://www.zincbar.com/event/valtinho-anastacio-84/
-END:VEVENT
-BEGIN:VEVENT
-UID:37e48ad97c238d61@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T161500Z
-DTEND:20261213T161500Z
-SUMMARY:Fall Yoga with The Yoga Room
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/fall-yoga-with-
- the-yoga-room/2026-12-13/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/fall-yoga-with-the-yoga-room/2026-12-13/
-END:VEVENT
-BEGIN:VEVENT
-UID:995975a81123302a@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T170000Z
-DTEND:20261213T170000Z
-SUMMARY:Fear and Desire + Kubrick Shorts
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/fear-and-desire
- -kubrick-shorts/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/fear-and-desire-kubrick-shorts/
-END:VEVENT
-BEGIN:VEVENT
-UID:004c3e0291a31468@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T190000Z
-DTEND:20261213T190000Z
-SUMMARY:Holiday Concert: Brahms Sextet in B-flat and Mozart Quintet in B-fl
- at
-DESCRIPTION:Cost: Not stated\nhttps://www.bargemusic.org/concert/holiday-co
- ncert-semplice-players/
-LOCATION:NY
-URL:https://www.bargemusic.org/concert/holiday-concert-semplice-players/
-END:VEVENT
-BEGIN:VEVENT
-UID:15ca8d43f139a25c@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T190000Z
-DTEND:20261213T222000Z
-SUMMARY:Saigon
-DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/saigon-10/
-LOCATION:St. Ann's Warehouse
-URL:https://stannswarehouse.org/show/saigon-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:90a455ff4a33c918@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T190000Z
-DTEND:20261213T190000Z
-SUMMARY:Holiday Concert: Opus 18\, Beethoven and Brahms
-DESCRIPTION:Cost: Not stated\nhttps://www.bargemusic.org/concert/holiday-co
- ncert-semplice-players/
-LOCATION:NY
-URL:https://www.bargemusic.org/concert/holiday-concert-semplice-players/
-END:VEVENT
-BEGIN:VEVENT
-UID:adf3ff96d6ffeee0@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T190000Z
-DTEND:20261213T210000Z
-SUMMARY:Maria Stuarda
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:d38a4b35bceba7ec@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T200000Z
-DTEND:20261213T210000Z
-SUMMARY:Holiday Julbord 2026 with Björk
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/holida
- y-julbord-2026-at-bjork/2026-12-13/2/
-LOCATION:58 Park Ave\, New York\, NY
-URL:https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/20
- 26-12-13/2/
-END:VEVENT
-BEGIN:VEVENT
-UID:eade0da69a7b8050@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T200000Z
-DTEND:20261213T210000Z
-SUMMARY:Holiday Julbord 2026 at Björk
-DESCRIPTION:Cost: Not stated\nhttps://www.scandinaviahouse.org/event/holida
- y-julbord-2026-at-bjork/2026-12-13/2/
-LOCATION:58 Park Ave\, New York\, NY
-URL:https://www.scandinaviahouse.org/event/holiday-julbord-2026-at-bjork/20
- 26-12-13/2/
-END:VEVENT
-BEGIN:VEVENT
-UID:6a14ccf21ea87061@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T210000Z
-DTEND:20261213T230000Z
-SUMMARY:Special Screening: Downtown 81
-DESCRIPTION:Cost: Not stated\nhttps://www.newmuseum.org/event/12-13-2026/
-LOCATION:New Museum
-URL:https://www.newmuseum.org/event/12-13-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:4809e01096c7ac02@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
-SUMMARY:Pavel Kolesnikov & Samson Tsoy\, Piano Four-Hands
-DESCRIPTION:Cost: Not stated\nhttps://www.frick.org/calendar
-LOCATION:1 E 70th St\, New York\, NY
-URL:https://www.frick.org/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:1a68e4b7d4267fc2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261213T230000Z
-DTEND:20261214T010000Z
-SUMMARY:Clint Coley
-DESCRIPTION:Cost: Not stated\nhttps://www.ticketmaster.com/clint-coley-broo
- klyn-new-york-12-13-2026/event/30006521DA7C97E1
-LOCATION:149 7th Street\, Brooklyn
-URL:https://www.ticketmaster.com/clint-coley-brooklyn-new-york-12-13-2026/e
- vent/30006521DA7C97E1
-END:VEVENT
-BEGIN:VEVENT
-UID:676ac2ac94e03c33@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261214T000000Z
-DTEND:20261214T030000Z
-SUMMARY:Sunshine Benzi
-DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
-LOCATION:Elsewhere
-URL:https://www.elsewhere.club/
-END:VEVENT
-BEGIN:VEVENT
-UID:7cc4f1934cf45c90@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261214T010000Z
-DTEND:20261214T030000Z
-SUMMARY:Dinner for One Presents: PRESENTS!
-DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
-LOCATION:Littlefield
-URL:https://littlefieldnyc.com/event/
-END:VEVENT
-BEGIN:VEVENT
-UID:b8ecb164a494d877@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261214T020000Z
-DTEND:20261214T040000Z
-SUMMARY:Ralph Barbosa
-DESCRIPTION:Cost: Not stated\nhttps://www.ticketmaster.com/ralph-barbosa-br
- ooklyn-new-york-12-13-2026/event/30006572EF43AEE9
-LOCATION:149 7th Street\, Brooklyn
-URL:https://www.ticketmaster.com/ralph-barbosa-brooklyn-new-york-12-13-2026
- /event/30006572EF43AEE9
-END:VEVENT
-BEGIN:VEVENT
-UID:1b17d7b254c21613@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:April Varner’s Vocal Revue
-DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/april-varners-v
- ocal-revue-3/
-LOCATION:Zinc Bar
-URL:https://www.zincbar.com/event/april-varners-vocal-revue-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:b5809d7d82ac19b2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261214T160000Z
-DTEND:20261214T173000Z
-SUMMARY:In-Person Vibrant Verbal Description Tour: Lefor-Openo
-DESCRIPTION:Cost: Not stated\nhttps://posterhouse.org/event/in-person-vibra
- nt-verbal-description-tour-lefor-openo/
-LOCATION:Poster House
-URL:https://posterhouse.org/event/in-person-vibrant-verbal-description-tour
- -lefor-openo/
-END:VEVENT
-BEGIN:VEVENT
-UID:7d4fdec209facdbf@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261214T180000Z
-DTEND:20261214T181500Z
-SUMMARY:Exhibition Talk | "From Bronze to Gold: Experiencing Sienese Art"
-DESCRIPTION:Cost: Not stated\nhttps://www.frick.org/calendar
-LOCATION:1 E 70th St\, New York\, NY
-URL:https://www.frick.org/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:c7e813505430da80@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261214T220000Z
-DTEND:20261215T013000Z
-SUMMARY:City Island Oyster Reef
-DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
- city-island-oyster-reef/
-LOCATION:The Explorers Club
-URL:https://www.explorers.org/calendar-of-events/city-island-oyster-reef/
-END:VEVENT
-BEGIN:VEVENT
-UID:885f81e3bc4bc9da@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261214T223000Z
-DTEND:20261215T003000Z
-SUMMARY:Vince Giordano & The Nighthawks
-DESCRIPTION:Sets 5:30 and 8:30\nCost: $24.91 to $45.76\nhttps://www.birdlan
- djazz.com/tm-event/vince-giordano-and-the-nighthawks-7/
-LOCATION:315 W 44th St\, New York\, NY
-URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
- -7/
-END:VEVENT
-BEGIN:VEVENT
-UID:0d5c8057154346d9@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261215T000000Z
-DTEND:20261215T031000Z
-SUMMARY:Joe Block’s Holiday Extravaganza feat. vocalists Shabnam Abedi an
- d Imani Rouselle
-DESCRIPTION:Cost: $24\nhttps://www.jazz.org/dizzys/
-LOCATION:Broadway at 60th Street\, New York
-URL:https://www.jazz.org/dizzys/
-END:VEVENT
-BEGIN:VEVENT
-UID:56b3c5c5090dc976@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261215T000000Z
-DTEND:20261215T020000Z
-SUMMARY:NIME: New Interfaces for Musical Expression
-DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
-LOCATION:Littlefield
-URL:https://littlefieldnyc.com/event/
-END:VEVENT
-BEGIN:VEVENT
-UID:6a7eef55f09879c7@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261215T010000Z
-DTEND:20261215T030000Z
-SUMMARY:Yunchan Lim\, Piano
-DESCRIPTION:All-Mozart PROGRAM\nCost: Not stated\nhttps://www.carnegiehall.
- org/events
-LOCATION:881 Seventh Ave\, New York\, NY
-URL:https://www.carnegiehall.org/events
-END:VEVENT
-BEGIN:VEVENT
 UID:e24379bb22203451@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Danton Boller Trio
@@ -1206,7 +45,7 @@ URL:https://www.zincbar.com/event/danton-boller-trio-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:e731816a5134fc4c@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:On sale: Frick Jan to May concerts on sale
@@ -1216,7 +55,7 @@ URL:https://www.frick.org/programs/concerts
 END:VEVENT
 BEGIN:VEVENT
 UID:7536e67878a6ce61@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261215T223000Z
 DTEND:20261216T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -1227,8 +66,40 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
  -7/
 END:VEVENT
 BEGIN:VEVENT
+UID:bc073af99a27cc43@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261215T230000Z
+DTEND:20261216T023000Z
+SUMMARY:Designed to Grow: Integrating Farms Into NYC Buildings
+DESCRIPTION:Cost: $15\nhttps://luma.com/7797gsle
+LOCATION:Farm.One\, Brooklyn
+URL:https://luma.com/7797gsle
+END:VEVENT
+BEGIN:VEVENT
+UID:d146ac0bc04d1f5d@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+SUMMARY:Secret Headliner
+DESCRIPTION:Cost: $25.00\nhttps://newyorkcomedyclub.com/events/secret-headl
+ iner-1
+LOCATION:85 East 4th Street\, New York
+URL:https://newyorkcomedyclub.com/events/secret-headliner-1
+END:VEVENT
+BEGIN:VEVENT
+UID:bc813201943c3105@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261215T233000Z
+DTEND:20261215T233000Z
+SUMMARY:Project Hail Mary
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/project-hail-ma
+ ry/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/project-hail-mary/
+END:VEVENT
+BEGIN:VEVENT
 UID:bb2478bacf5c8463@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
 SUMMARY:The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Allia
@@ -1238,8 +109,30 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
+UID:87ef6ea582124a3b@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261216T000000Z
+DTEND:20261216T030000Z
+SUMMARY:Back of House Ball: Concrete Pour Party
+DESCRIPTION:Cost: $50\nhttps://luma.com/1kc75xpg
+LOCATION:New York
+URL:https://luma.com/1kc75xpg
+END:VEVENT
+BEGIN:VEVENT
+UID:d96192a4234cf67f@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261216T000000Z
+DTEND:20261216T020000Z
+SUMMARY:Jessica Kirson Live in New York
+DESCRIPTION:Cost: $35.00\nhttps://newyorkcomedyclub.com/events/jessica-kirs
+ on-live-in-new-york-2026-12-15190000
+LOCATION: 241 East 24th Street\, New York
+URL:https://newyorkcomedyclub.com/events/jessica-kirson-live-in-new-york-20
+ 26-12-15190000
+END:VEVENT
+BEGIN:VEVENT
 UID:c47a6c18093087b0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261216T003000Z
 DTEND:20261216T023000Z
 SUMMARY:How Nick Stole Christmas: A Christmas Comedy Cabaret
@@ -1250,18 +143,8 @@ URL:https://www.ticketmaster.com/how-nick-stole-christmas-a-christmas-brook
  lyn-new-york-12-15-2026/event/30006561EA8489C0
 END:VEVENT
 BEGIN:VEVENT
-UID:e67fe95a155c99d4@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261216T003000Z
-DTEND:20261216T023000Z
-SUMMARY:Samson et Dalila
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:dd74e5ed962f1195@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261216T010000Z
 DTEND:20261216T030000Z
 SUMMARY:Once More\, With Feeling: Live! 25th Anniversary Show
@@ -1270,19 +153,8 @@ LOCATION:Littlefield
 URL:https://littlefieldnyc.com/event/
 END:VEVENT
 BEGIN:VEVENT
-UID:7e1ba2466d8e2308@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:TJG Signature Series presents TYSHAWN SOREY
-DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/tyshaw-sorey
- -dec-16-19-2026
-LOCATION:The Jazz Gallery
-URL:https://jazzgallery.org/calendar/tyshaw-sorey-dec-16-19-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:d9705bfdebb90775@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:William Hill III Trio
@@ -1293,7 +165,7 @@ URL:https://www.zincbar.com/event/william-hill-iii-trio-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef4a78f6c9f6db17@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Bryan Eng Trio
@@ -1303,8 +175,19 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/bryan-eng-trio-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:7e1ba2466d8e2308@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:TJG Signature Series presents TYSHAWN SOREY
+DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/tyshaw-sorey
+ -dec-16-19-2026
+LOCATION:The Jazz Gallery
+URL:https://jazzgallery.org/calendar/tyshaw-sorey-dec-16-19-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:1f63bd2e9d5d4aab@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Met Opera Under 40 night
@@ -1314,8 +197,40 @@ LOCATION:Metropolitan Opera
 URL:https://www.metopera.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:0682f6ac8c0ce958@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261216T170000Z
+DTEND:20261216T180000Z
+SUMMARY:Dispatches from the Field: President Barbara Doran
+DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
+ dispatches-from-the-field-president-barbara-doran/
+LOCATION:The Explorers Club
+URL:https://www.explorers.org/calendar-of-events/dispatches-from-the-field-
+ president-barbara-doran/
+END:VEVENT
+BEGIN:VEVENT
+UID:d8dcd4c74afeca2a@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261216T230000Z
+DTEND:20261217T020000Z
+SUMMARY:Dirt-Y Dancing
+DESCRIPTION:Cost: $35\nhttps://luma.com/r2xjfw7p
+LOCATION:Starr Bar\, Brooklyn
+URL:https://luma.com/r2xjfw7p
+END:VEVENT
+BEGIN:VEVENT
+UID:6031340de4553c49@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261216T233000Z
+DTEND:20261217T023000Z
+SUMMARY:Not Your Mother’s Mahjong 12/16: Merry Mahjmas 🎄🎅
+DESCRIPTION:Cost: $25\nhttps://luma.com/nymm-6v5q
+LOCATION:Birdie's Sporting Club\, Brooklyn
+URL:https://luma.com/nymm-6v5q
+END:VEVENT
+BEGIN:VEVENT
 UID:27200e35a6f9bfc4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261217T000000Z
 DTEND:20261217T032000Z
 SUMMARY:Saigon
@@ -1324,18 +239,35 @@ LOCATION:St. Ann's Warehouse
 URL:https://stannswarehouse.org/show/saigon-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:1f83afef2ded4d37@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261217T003000Z
-DTEND:20261217T023000Z
-SUMMARY:Samson et Dalila
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:9ef09f6087d22c52@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261217T000000Z
+DTEND:20261217T020000Z
+SUMMARY:The Boy Friends ft: Matt Lopes\, Corey B\, Marcus Monroe\, Ben Kirs
+ chenbaum\, Kitty Reynolds\, Wyatt Feegrado\, Luke Feegrado
+DESCRIPTION:Cost: $25.00\nhttps://newyorkcomedyclub.com/events/the-boy-frie
+ nds-ft-matt-lopes-corey-b-marcus-monroe-ben-kirschenbaum-kitty-reynolds-wy
+ att-feegrado-luke-feegrado
+LOCATION:236 W 78th Street\, New York
+URL:https://newyorkcomedyclub.com/events/the-boy-friends-ft-matt-lopes-core
+ y-b-marcus-monroe-ben-kirschenbaum-kitty-reynolds-wyatt-feegrado-luke-feeg
+ rado
+END:VEVENT
+BEGIN:VEVENT
+UID:a2f73c8fc6039e0c@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261217T004500Z
+DTEND:20261217T024500Z
+SUMMARY:Story Warz w/ Big Jay Oakerson\, Luis J Gomez + Special Guests
+DESCRIPTION:Cost: $25.00\nhttps://newyorkcomedyclub.com/events/story-warz-w
+ -big-jay-oakerson-luis-j-gomez-special-guests-2026-12-16194500
+LOCATION: 241 East 24th Street\, New York
+URL:https://newyorkcomedyclub.com/events/story-warz-w-big-jay-oakerson-luis
+ -j-gomez-special-guests-2026-12-16194500
 END:VEVENT
 BEGIN:VEVENT
 UID:4b74a46e43235418@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:The Christmas Song Parody Competition
@@ -1344,19 +276,8 @@ LOCATION:Littlefield
 URL:https://littlefieldnyc.com/event/
 END:VEVENT
 BEGIN:VEVENT
-UID:3095ac2e75de6bbf@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20270104
-SUMMARY:Cozy Classic Consoles
-DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/cozy-classic-co
- nsoles/
-LOCATION:Museum of the Moving Image
-URL:https://movingimage.org/event/cozy-classic-consoles/
-END:VEVENT
-BEGIN:VEVENT
 UID:255ca6020e2d67e4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Axel Tosca’s Cuban Jam
@@ -1366,8 +287,19 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/axel-toscas-cuban-jam-52/
 END:VEVENT
 BEGIN:VEVENT
+UID:3095ac2e75de6bbf@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270104
+SUMMARY:Cozy Classic Consoles
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/cozy-classic-co
+ nsoles/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/cozy-classic-consoles/
+END:VEVENT
+BEGIN:VEVENT
 UID:d8594900779ec061@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261217T180000Z
 DTEND:20261217T190000Z
 SUMMARY:Juilliard415
@@ -1377,7 +309,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3325951d564b6862@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261217T210000Z
 DTEND:20261217T210000Z
 SUMMARY:Jim Henson Exhibition Guided Tours
@@ -1388,7 +320,7 @@ URL:https://movingimage.org/event/30518/2026-12-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1afb50c1694eeb0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261217T220000Z
 DTEND:20261217T230000Z
 SUMMARY:Docent Tour: Just Say Nyet
@@ -1399,7 +331,7 @@ URL:https://posterhouse.org/event/docent-tour-just-say-nyet/
 END:VEVENT
 BEGIN:VEVENT
 UID:5894bce05c803f0f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261217T230000Z
 DTEND:20261218T013000Z
 SUMMARY:XX500 Marshall Islands Extremophile Expedition 2026
@@ -1410,8 +342,20 @@ URL:https://www.explorers.org/calendar-of-events/xx500-marshall-islands-ext
  remophile-expedition-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:6a878717278f5ca7@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261217T230000Z
+DTEND:20261218T010000Z
+SUMMARY:Elle Orlando\, Jamell Sirleaf\, Liam Nelson
+DESCRIPTION:Cost: $25.00\nhttps://newyorkcomedyclub.com/events/elle-orlando
+ -jamell-sirleaf-liam-nelson
+LOCATION: 241 East 24th Street\, New York
+URL:https://newyorkcomedyclub.com/events/elle-orlando-jamell-sirleaf-liam-n
+ elson
+END:VEVENT
+BEGIN:VEVENT
 UID:35b25fde8174917b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261217T233000Z
 DTEND:20261218T010000Z
 SUMMARY:Madness and Mentorship: Topical Cream and the New Museum on Educati
@@ -1422,7 +366,7 @@ URL:https://www.newmuseum.org/event/12-17-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2dc2b4ba4ab4dffa@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
 SUMMARY:Christian Sands Quartet: Christmas Stories
@@ -1432,7 +376,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c2c9b4d3c064c25@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261218T000000Z
 DTEND:20261218T032000Z
 SUMMARY:Saigon
@@ -1442,7 +386,7 @@ URL:https://stannswarehouse.org/show/saigon-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:191fa659fd204f29@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261218T000000Z
 DTEND:20261218T030000Z
 SUMMARY:Reverend Baron\, John Andrews and the Yawns
@@ -1451,18 +395,20 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
-UID:b709a59fa72387af@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261218T000000Z
-DTEND:20261218T020000Z
-SUMMARY:Maria Stuarda
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:d84e4fe59044fe1e@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261218T003000Z
+DTEND:20261218T023000Z
+SUMMARY:Angelo Colina (En Español)
+DESCRIPTION:Cost: $35.00\nhttps://newyorkcomedyclub.com/events/angelo-colin
+ a-en-espanol-12-17-26-07-30-pm
+LOCATION:236 W 78th Street\, New York
+URL:https://newyorkcomedyclub.com/events/angelo-colina-en-espanol-12-17-26-
+ 07-30-pm
 END:VEVENT
 BEGIN:VEVENT
 UID:e509ba8495ac9405@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261218T003000Z
 DTEND:20261218T023000Z
 SUMMARY:Don't Stop I'm About to Jazz
@@ -1473,8 +419,19 @@ URL:https://www.ticketmaster.com/dont-stop-im-about-to-jazz-brooklyn-new-yo
  rk-12-17-2026/event/3000655250ECA6BD
 END:VEVENT
 BEGIN:VEVENT
+UID:6c4fe681d0e13eac@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261218T010000Z
+DTEND:20261218T030000Z
+SUMMARY:A Christmas Carol & The Nightmare Before Christmas Entirely From Me
+ mory
+DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
+LOCATION:Littlefield
+URL:https://littlefieldnyc.com/event/
+END:VEVENT
+BEGIN:VEVENT
 UID:05ef3b309ba32ae7@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:The Mingus Dynasty
@@ -1485,7 +442,7 @@ URL:https://www.zincbar.com/event/the-mingus-dynasty-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:6c8b6f126ae1d471@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261218T210000Z
 DTEND:20261218T230000Z
 SUMMARY:Bowery Art Space
@@ -1495,17 +452,29 @@ URL:https://www.newmuseum.org/event/12-18-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2514bae2859f3314@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261218T220000Z
-DTEND:20261219T000000Z
+DTSTAMP:20261215T071423Z
+DTSTART:20261218T230000Z
+DTEND:20261219T010000Z
 SUMMARY:Sketch Night
 DESCRIPTION:Cost: Not stated\nhttps://www.frick.org/calendar
 LOCATION:1 E 70th St\, New York\, NY
 URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:9c84aeaba38d8f96@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261218T230000Z
+DTEND:20261219T010000Z
+SUMMARY:New York Comedy Club Presents
+DESCRIPTION:Cost: $25.00\nhttps://newyorkcomedyclub.com/events/new-york-com
+ edy-club-presents-2026-12-18180000
+LOCATION:85 East 4th Street\, New York
+URL:https://newyorkcomedyclub.com/events/new-york-comedy-club-presents-2026
+ -12-18180000
+END:VEVENT
+BEGIN:VEVENT
 UID:0766dbc4b8c7fdb4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261218T233000Z
 DTEND:20261218T233000Z
 SUMMARY:Eyes Wide Shut
@@ -1516,7 +485,7 @@ URL:https://movingimage.org/event/eyes-wide-shut-2026/2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:d511f15c803a54dd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T000000Z
 DTEND:20261219T032000Z
 SUMMARY:Saigon
@@ -1526,7 +495,7 @@ URL:https://stannswarehouse.org/show/saigon-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef2a491d0606541d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T000000Z
 DTEND:20261219T070000Z
 SUMMARY:Combo Chimbita - 10 Year Anniversary w/ Yasser Tejeda\, Discolocas
@@ -1535,18 +504,18 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
-UID:6011b4270036d089@nyc-culture
-DTSTAMP:20261211T025856Z
+UID:c17661ce56bdfdbd@nyc-culture
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
-SUMMARY:Samson et Dalila
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+SUMMARY:Morir Soñando: Holiday Live Podcast & Comedy Show
+DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
+LOCATION:Littlefield
+URL:https://littlefieldnyc.com/event/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0325e35067dca53@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:The New York Pops
@@ -1556,7 +525,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:0018f8db09366ba0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
 SUMMARY:esperanza spalding
@@ -1566,7 +535,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f8ddb20042e6b1@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T033000Z
 DTEND:20261219T070000Z
 SUMMARY:Shabe Yalda with Club Joon
@@ -1575,8 +544,19 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:906962fa88b67a61@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261219T040000Z
+DTEND:20261219T060000Z
+SUMMARY:WHINE SLOW: THE CHRISTMAS EDITION – NYC’s Biggest Dancehall & S
+ oca Party
+DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
+LOCATION:Littlefield
+URL:https://littlefieldnyc.com/event/
+END:VEVENT
+BEGIN:VEVENT
 UID:9f6d381cf3f54d23@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T140000Z
 DTEND:20261219T151500Z
 SUMMARY:Art Dialogues: Vecchietta’s "Resurrection of Christ"
@@ -1586,7 +566,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:504f99a5d8c7843d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T173000Z
 DTEND:20261219T173000Z
 SUMMARY:Meet Me in St. Louis
@@ -1596,18 +576,8 @@ LOCATION:Museum of the Moving Image
 URL:https://movingimage.org/event/meet-me-in-st-louis-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:3a79676b83aedafc@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:Maria Stuarda
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:9dbcde3f3a5fe5bc@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T190000Z
 DTEND:20261219T190000Z
 SUMMARY:Holiday Concert in Celebration of Christmas: Goldberg Variations wi
@@ -1620,7 +590,7 @@ URL:https://www.bargemusic.org/concert/holiday-concert-goldberg-variations-
 END:VEVENT
 BEGIN:VEVENT
 UID:290997a5e0e3db41@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
 SUMMARY:Conrad Tao
@@ -1631,7 +601,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:4ed26592420e198e@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261219T200000Z
 DTEND:20261219T200000Z
 SUMMARY:Jim Henson Exhibition Guided Tours
@@ -1642,7 +612,7 @@ URL:https://movingimage.org/event/30518/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:e114b3fe7799d92d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T000000Z
 DTEND:20261220T033000Z
 SUMMARY:LPR Presents: Son Lux & Friends
@@ -1652,7 +622,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:27c3424fb95234e1@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T000000Z
 DTEND:20261220T032000Z
 SUMMARY:Saigon
@@ -1662,7 +632,7 @@ URL:https://stannswarehouse.org/show/saigon-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:808f9347e0adbd07@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:Sour Widows\, Taxidermists\, Dimitri Giannopoulos
@@ -1672,7 +642,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:86d1505bab1fe118@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:The Janiken Dansen Show
@@ -1681,8 +651,19 @@ LOCATION:Participant Inc
 URL:https://participantinc.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:5b539ae5a37a44c8@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
+SUMMARY:Golden Hour Fest hosted by Charlene Kaye – a festival of all Asia
+ n artists!
+DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
+LOCATION:Littlefield
+URL:https://littlefieldnyc.com/event/
+END:VEVENT
+BEGIN:VEVENT
 UID:a8e82971903cd096@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:The New York Pops
@@ -1691,18 +672,8 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:9e93e28fbb7fad30@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Samson et Dalila
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:8f112a4fae444910@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T033000Z
 DTEND:20261220T080000Z
 SUMMARY:Perreo Intenso: Noche Buena
@@ -1711,8 +682,18 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:9ca84c3412783976@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261220T040000Z
+DTEND:20261220T060000Z
+SUMMARY:Reggae Rewind
+DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
+LOCATION:Littlefield
+URL:https://littlefieldnyc.com/event/
+END:VEVENT
+BEGIN:VEVENT
 UID:4e935c9a69ff229f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Valtinho Anastácio
@@ -1723,7 +704,7 @@ URL:https://www.zincbar.com/event/valtinho-anastacio-85/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d37838fda2b07fa@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T150000Z
 DTEND:20261220T230000Z
 SUMMARY:Third Sunday Always Free
@@ -1734,7 +715,7 @@ URL:https://posterhouse.org/event/third-sunday-always-free-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:628d4c28cf385c5b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T161500Z
 DTEND:20261220T161500Z
 SUMMARY:Fall Yoga with The Yoga Room
@@ -1745,7 +726,7 @@ URL:https://movingimage.org/event/fall-yoga-with-the-yoga-room/2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:69ab754de78be83f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T161500Z
 DTEND:20261220T161500Z
 SUMMARY:Emmet Otter’s Jug-Band Christmas
@@ -1756,7 +737,7 @@ URL:https://movingimage.org/event/emmet-otters-jug-band-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e2fd68275ee29dc@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T190000Z
 DTEND:20261220T190000Z
 SUMMARY:Holiday Concert in Celebration of Christmas: Goldberg Variations wi
@@ -1769,7 +750,7 @@ URL:https://www.bargemusic.org/concert/holiday-concert-goldberg-variations-
 END:VEVENT
 BEGIN:VEVENT
 UID:a8dd3520ccedfd26@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T190000Z
 DTEND:20261220T222000Z
 SUMMARY:Saigon
@@ -1779,7 +760,7 @@ URL:https://stannswarehouse.org/show/saigon-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:2154cc0358e069dd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T190000Z
 DTEND:20261221T030000Z
 SUMMARY:Bad Habit by HARDER
@@ -1788,18 +769,8 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
-UID:91b1f5f64248291e@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Maria Stuarda
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:3ceee561f2bbfbfe@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:Zane Rodulfo\, Percussion
@@ -1809,8 +780,18 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:7ecae9d0e05149d0@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261221T000000Z
+DTEND:20261221T020000Z
+SUMMARY:LPR Presents: The Slackers
+DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
+LOCATION:Littlefield
+URL:https://littlefieldnyc.com/event/
+END:VEVENT
+BEGIN:VEVENT
 UID:5eac645f6a851e9d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261221T000000Z
 DTEND:20261221T020000Z
 SUMMARY:The Janiken Dansen Show
@@ -1819,19 +800,8 @@ LOCATION:Participant Inc
 URL:https://participantinc.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:14876049bf30b2f2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Jazz Composers' Showcase Vol. 23
-DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/jcs-dec-21-2
- 026
-LOCATION:The Jazz Gallery
-URL:https://jazzgallery.org/calendar/jcs-dec-21-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:0e098f01bcf66574@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Campbell Brothers
@@ -1841,8 +811,19 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/the-campbell-brothers-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:14876049bf30b2f2@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Jazz Composers' Showcase Vol. 23
+DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/jcs-dec-21-2
+ 026
+LOCATION:The Jazz Gallery
+URL:https://jazzgallery.org/calendar/jcs-dec-21-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:0e193069f42cd1ca@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261221T230000Z
 DTEND:20261222T013000Z
 SUMMARY:The 10 ½ Greatest Adventures on Earth
@@ -1854,7 +835,7 @@ URL:https://www.explorers.org/calendar-of-events/the-10-%c2%bd-greatest-adv
 END:VEVENT
 BEGIN:VEVENT
 UID:b351e963def2f53e@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261222T000000Z
 DTEND:20261222T020000Z
 SUMMARY:Matt Wilson’s Christmas Tree-O
@@ -1864,7 +845,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:ae979b4085545d18@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261222T000000Z
 DTEND:20261222T020000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -1875,19 +856,8 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
  -7/
 END:VEVENT
 BEGIN:VEVENT
-UID:a1bbeaa3ce4b4d30@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Jamile Quartet feat. Steve Wilson
-DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/jamile-dec-2
- 2-2026
-LOCATION:The Jazz Gallery
-URL:https://jazzgallery.org/calendar/jamile-dec-22-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:fb0886dd75829813@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Johnny O’Neal Trio
@@ -1897,8 +867,19 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/johnny-oneal-trio-8/
 END:VEVENT
 BEGIN:VEVENT
+UID:a1bbeaa3ce4b4d30@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Jamile Quartet feat. Steve Wilson
+DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/jamile-dec-2
+ 2-2026
+LOCATION:The Jazz Gallery
+URL:https://jazzgallery.org/calendar/jamile-dec-22-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:f42bb5112826e25b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261223T000000Z
 DTEND:20261223T020000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -1909,29 +890,8 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
  -7/
 END:VEVENT
 BEGIN:VEVENT
-UID:e842502dd39ec292@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261223T003000Z
-DTEND:20261223T023000Z
-SUMMARY:Samson et Dalila
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:20902046d8446f78@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Theo Bleckmann & Friends Holiday Concert
-DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/theo-bleckma
- nn-dec23-2026
-LOCATION:The Jazz Gallery
-URL:https://jazzgallery.org/calendar/theo-bleckmann-dec23-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:8e175a62289f4f17@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Seoyeon Im Quartet
@@ -1942,7 +902,7 @@ URL:https://www.zincbar.com/event/seoyeon-im-quartet-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:21ce513f8801a267@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Bryan Eng Trio
@@ -1952,8 +912,19 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/bryan-eng-trio-4/
 END:VEVENT
 BEGIN:VEVENT
+UID:20902046d8446f78@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Theo Bleckmann & Friends Holiday Concert
+DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/theo-bleckma
+ nn-dec23-2026
+LOCATION:The Jazz Gallery
+URL:https://jazzgallery.org/calendar/theo-bleckmann-dec23-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:002b8e8c2cb9fe95@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Theo Bleckmann & Friends
@@ -1964,7 +935,7 @@ URL:https://jazzgallery.org/calendar/theo-bleckmann-dec23-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:86064534f8bd8f17@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261224T000000Z
 DTEND:20261224T031000Z
 SUMMARY:Marcus and Riza Printup’s Pajama Jam Jazz Party
@@ -1974,7 +945,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:324bdc7f73adc219@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261224T000000Z
 DTEND:20261224T020000Z
 SUMMARY:Marcus Printup’s Ugly Holiday Sweater Party
@@ -1984,7 +955,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fb586c23276ec77@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261224T000000Z
 DTEND:20261224T031000Z
 SUMMARY:Marcus Printup's Holiday Pajama Party
@@ -1993,18 +964,8 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
-UID:93b55b6ef487f2b4@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261224T003000Z
-DTEND:20261224T023000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:988953cb4811e51d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Axel Tosca’s Cuban Jam
@@ -2014,18 +975,8 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/axel-toscas-cuban-jam-53/
 END:VEVENT
 BEGIN:VEVENT
-UID:4599ce97a3c35889@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261224T170000Z
-DTEND:20261224T190000Z
-SUMMARY:Die Zauberflote Reduction
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:32a2a3952a33b164@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261224T230000Z
 DTEND:20261225T010000Z
 SUMMARY:Christmas Eve Julbord 2026 at Björk
@@ -2037,7 +988,7 @@ URL:https://www.scandinaviahouse.org/event/christmas-eve-julbord-2026-at-bj
 END:VEVENT
 BEGIN:VEVENT
 UID:df9c1c73407e563c@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261225T000000Z
 DTEND:20261225T020000Z
 SUMMARY:New York String Orchestra
@@ -2048,7 +999,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:bd96f3e8fa21d0d1@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Club Closed for the Holiday
@@ -2059,7 +1010,7 @@ URL:https://www.zincbar.com/event/club-closed-for-the-holiday-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a97b28194c85db4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261226T160000Z
 DTEND:20261226T160000Z
 SUMMARY:Touch Object Experience
@@ -2069,18 +1020,20 @@ LOCATION:Museum of the Moving Image
 URL:https://movingimage.org/event/touch-object-experience/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:89c331e402b80c2c@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261226T170000Z
-DTEND:20261226T190000Z
-SUMMARY:Die Zauberflote Reduction
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:60ce1ac47278c07f@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261226T173000Z
+DTEND:20261226T173000Z
+SUMMARY:The Muppet Christmas Carol: The Uncut Version
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/the-muppet-chri
+ stmas-carol-the-uncut-version/2026-12-26/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/the-muppet-christmas-carol-the-uncut-vers
+ ion/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb99b4938fc41ea@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261226T190000Z
 DTEND:20261226T190000Z
 SUMMARY:Holiday Concert in Celebration of New Year’s: Vivaldi’s Four Se
@@ -2093,7 +1046,7 @@ URL:https://www.bargemusic.org/concert/holiday-concert-vivaldis-four-season
 END:VEVENT
 BEGIN:VEVENT
 UID:78540198fcb91660@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Carlos Henriquez Nonet
@@ -2103,7 +1056,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:9924d49f7a0d09d4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261227T033000Z
 DTEND:20261227T090000Z
 SUMMARY:Disco Tehran - End of Year Party
@@ -2112,8 +1065,18 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:557baf9f34f74e62@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261227T040000Z
+DTEND:20261227T060000Z
+SUMMARY:Dancehall Forever
+DESCRIPTION:Cost: Not stated\nhttps://littlefieldnyc.com/event/
+LOCATION:Littlefield
+URL:https://littlefieldnyc.com/event/
+END:VEVENT
+BEGIN:VEVENT
 UID:2e1b8b08b18b4aa2@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Valtinho Anastácio
@@ -2123,8 +1086,30 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/valtinho-anastacio-86/
 END:VEVENT
 BEGIN:VEVENT
+UID:e2e04851544adc35@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261227T161500Z
+DTEND:20261227T161500Z
+SUMMARY:Fall Yoga with The Yoga Room
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/fall-yoga-with-
+ the-yoga-room/2026-12-27/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/fall-yoga-with-the-yoga-room/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:cba382da25d450c3@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261227T171500Z
+DTEND:20261227T171500Z
+SUMMARY:The Four Horsemen of the Apocalypse
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/the-four-horsem
+ en-of-the-apocalypse-2026/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/the-four-horsemen-of-the-apocalypse-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:17ccc1c999c1bf6a@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261227T190000Z
 DTEND:20261227T190000Z
 SUMMARY:Holiday Concert in Celebration of New Year’s: Vivaldi’s Seasons
@@ -2137,7 +1122,7 @@ URL:https://www.bargemusic.org/concert/holiday-concert-vivaldis-seasons-and
 END:VEVENT
 BEGIN:VEVENT
 UID:38a704b2d2dc7633@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Elew Trio
@@ -2146,18 +1131,20 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/elew-trio-7/
 END:VEVENT
 BEGIN:VEVENT
-UID:b71228dd4b9053da@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261228T160000Z
-DTEND:20261228T180000Z
-SUMMARY:Die Zauberflote Reduction
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:657135735af18183@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261228T170000Z
+DTEND:20261228T170000Z
+SUMMARY:E.T. the Extra-Terrestrial
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/e-t-the-extra-t
+ errestrial-2026/2026-12-28/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/e-t-the-extra-terrestrial-2026/2026-12-28
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:a2c207c8e56af9cd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261228T223000Z
 DTEND:20261229T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -2169,7 +1156,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:6566ab33d70f1f86@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261229T010000Z
 DTEND:20261229T030000Z
 SUMMARY:New York String Orchestra
@@ -2180,7 +1167,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:d96f88040dd54793@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Vanisha Gould Quaret
@@ -2190,8 +1177,31 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/vanisha-gould-quaret/
 END:VEVENT
 BEGIN:VEVENT
+UID:d8cdcb36dda76fa2@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261229T153000Z
+DTEND:20261229T153000Z
+SUMMARY:The Great Muppet Caper
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/the-great-muppe
+ t-caper-2026/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/the-great-muppet-caper-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:135087f83fe64f3c@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20261229T171500Z
+DTEND:20261229T171500Z
+SUMMARY:E.T. the Extra-Terrestrial
+DESCRIPTION:Cost: Not stated\nhttps://movingimage.org/event/e-t-the-extra-t
+ errestrial-2026/2026-12-29/
+LOCATION:Museum of the Moving Image
+URL:https://movingimage.org/event/e-t-the-extra-terrestrial-2026/2026-12-29
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:8e3c9304b1c07927@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261230T000000Z
 DTEND:20261230T020000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -2203,7 +1213,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:05af4398603f5212@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Mejedi Owusu Quartet
@@ -2214,7 +1224,7 @@ URL:https://www.zincbar.com/event/mejedi-owusu-quartet-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:c6cd98b5637dda6e@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Bryan Eng Trio
@@ -2224,18 +1234,8 @@ LOCATION:Zinc Bar
 URL:https://www.zincbar.com/event/bryan-eng-trio-5/
 END:VEVENT
 BEGIN:VEVENT
-UID:77caff354c63ec78@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261230T170000Z
-DTEND:20261230T190000Z
-SUMMARY:Die Zauberflote Reduction
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:50f922e447b9ef6b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261231T033000Z
 DTEND:20261231T090000Z
 SUMMARY:Dylan Brady\, Nick León
@@ -2245,7 +1245,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:c98b8e946631594f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Willerm Delisfort and Jason Marshall
@@ -2256,7 +1256,7 @@ URL:https://www.zincbar.com/event/willerm-delisfort-and-jason-marshall/
 END:VEVENT
 BEGIN:VEVENT
 UID:fbb47325970c0ded@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20261231T220000Z
 DTEND:20270101T030000Z
 SUMMARY:New Year’s Eve Prix-Fixe
@@ -2266,18 +1266,8 @@ LOCATION:58 Park Avenue\, New York\, NY
 URL:https://www.scandinaviahouse.org/event/nordic-new-years-eve-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:f0136b817c00ae78@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20261231T233000Z
-DTEND:20270101T013000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:e60dbda571789043@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270101T003000Z
 DTEND:20270101T051000Z
 SUMMARY:Dizzy's New Year's Eve with Carlos Henriquez Nonet
@@ -2286,8 +1276,19 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
+UID:9013bb5ce288982d@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Tyreek McDole’s hvlt
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/tyreek-mcdoles-
+ hvlt/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/tyreek-mcdoles-hvlt/
+END:VEVENT
+BEGIN:VEVENT
 UID:f6d6c3baffd2e464@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270101T180000Z
 DTEND:20270101T200000Z
 SUMMARY:The 53rd Annual New Year's Day Marathon
@@ -2299,7 +1300,7 @@ URL:https://www.poetryproject.org/events/the-53rd-annual-new-year-s-day-mar
 END:VEVENT
 BEGIN:VEVENT
 UID:ce2b36d6ef25b4cf@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270102T040000Z
 DTEND:20270102T080000Z
 SUMMARY:New Year's Day: Soul Summit
@@ -2308,18 +1309,8 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
-UID:62b0a6eee167068f@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270102T170000Z
-DTEND:20270102T190000Z
-SUMMARY:La Fanciulla del West
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:8aef1d4fb0272dce@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270103T000000Z
 DTEND:20270103T020000Z
 SUMMARY:Dan Nimmer Trio
@@ -2329,7 +1320,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a01dbef0679f2d9@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270103T000000Z
 DTEND:20270103T030000Z
 SUMMARY:Flurry + Small Pond + Boris & The Mess
@@ -2338,8 +1329,19 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:7056712a87c51d04@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Valtinho Anastácio
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/valtinho-anasta
+ cio-87/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/valtinho-anastacio-87/
+END:VEVENT
+BEGIN:VEVENT
 UID:83abd932d67f5fe3@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270103T160000Z
 DTEND:20270103T190000Z
 SUMMARY:Open Studio: Silkscreen
@@ -2349,8 +1351,19 @@ LOCATION:Poster House
 URL:https://posterhouse.org/event/open-studio-silkscreen-4/
 END:VEVENT
 BEGIN:VEVENT
+UID:2e9a300e74c280b7@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Caroline Davis
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/caroline-davis-
+ 2/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/caroline-davis-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:362feaff489011c7@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270104T223000Z
 DTEND:20270105T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -2362,7 +1375,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:99ce40fbf4a4443d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270105T000000Z
 DTEND:20270105T031000Z
 SUMMARY:Jazz Academy Youth Orchestra and Big Band
@@ -2372,7 +1385,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c7891ce6f0e4545@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270105T000000Z
 DTEND:20270105T031000Z
 SUMMARY:Jazz at Lincoln Center Youth Orchestra
@@ -2381,8 +1394,19 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
+UID:d453efc37c59d93d@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Nick Rossi Quartet
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/nick-rossi-quar
+ tet/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/nick-rossi-quartet/
+END:VEVENT
+BEGIN:VEVENT
 UID:869d500f9834c509@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270105T223000Z
 DTEND:20270106T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -2394,7 +1418,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:bea1a9ff5c3e4b2f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270106T000000Z
 DTEND:20270106T031000Z
 SUMMARY:Salsa Meets Jazz
@@ -2403,18 +1427,19 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
-UID:3bc2984c0c9ef0a8@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270106T003000Z
-DTEND:20270106T023000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:4ac7ad3cdba30b97@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Will Bernard Quartet
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/will-bernard-qu
+ artet-2/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/will-bernard-quartet-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e87ddb2edf8b6def@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270107T000000Z
 DTEND:20270107T031000Z
 SUMMARY:A Tribute to Jazz from Detroit: David Janeway Quintet
@@ -2423,18 +1448,19 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
-UID:0447a80094a1cbdd@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270107T003000Z
-DTEND:20270107T023000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:904ef47080a53eb3@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Axel Tosca’s Cuban Jam
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/axel-toscas-cub
+ an-jam-54/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/axel-toscas-cuban-jam-54/
 END:VEVENT
 BEGIN:VEVENT
 UID:84a30d764f4757bb@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Roy Hargrove Big Band Monthly Residency
@@ -2445,7 +1471,7 @@ URL:https://jazzgallery.org/calendar/rhbb-jan-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:93d85dabee2aad2a@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270107T220000Z
 DTEND:20270108T000000Z
 SUMMARY:Sketch Night
@@ -2454,8 +1480,18 @@ LOCATION:1 E 70th St\, New York\, NY
 URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:bbe2f5bf65cd2cdd@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270107T233000Z
+DTEND:20270108T010000Z
+SUMMARY:Sara Driver and Lee Quiñones on the Bowery
+DESCRIPTION:Cost: Not stated\nhttps://www.newmuseum.org/event/01-07-2027/
+LOCATION:New Museum
+URL:https://www.newmuseum.org/event/01-07-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:1da577ee7584bb04@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270108T000000Z
 DTEND:20270108T020000Z
 SUMMARY:Robert Hurst Quartet feat. Special Guests
@@ -2464,8 +1500,18 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
+UID:002a0b02432a648d@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Mark Gross
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/mark-gross/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/mark-gross/
+END:VEVENT
+BEGIN:VEVENT
 UID:3971f60626604a7e@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270109T000000Z
 DTEND:20270109T030000Z
 SUMMARY:Pets Dot Com\, Feedback\, The History Of
@@ -2474,18 +1520,8 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
-UID:076b127d49f93bd1@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270109T003000Z
-DTEND:20270109T023000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:97bb8d443773bfae@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270109T033000Z
 DTEND:20270109T080000Z
 SUMMARY:Club Paraíso: Rave Del Mundo
@@ -2494,8 +1530,28 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:3be86ac6a060843b@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Blue Futures: Arts & Ocean Science Pop-Up
+DESCRIPTION:Cost: Not stated\nhttps://lmcc.net/events/blue-futures/
+LOCATION:89 S St Viaduct\, New York\, NY
+URL:https://lmcc.net/events/blue-futures/
+END:VEVENT
+BEGIN:VEVENT
+UID:cc5938c8c95bbdeb@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Mark Gross
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/mark-gross-3/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/mark-gross-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:76160257238036bc@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Living Posters: Slime Mold Workshop with Ringailė Demšytė
@@ -2506,18 +1562,8 @@ URL:https://posterhouse.org/event/living-posters-slime-mold-workshop-with-r
  ingaile-demsyte/
 END:VEVENT
 BEGIN:VEVENT
-UID:b0cd16b6f3d55b7b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270109T180000Z
-DTEND:20270109T200000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:c7337fc68f474e2b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270109T233000Z
 DTEND:20270110T003000Z
 SUMMARY:Vilnius Nightlife Graphics 1992–2024 with Ringailė Demšytė
@@ -2529,7 +1575,7 @@ URL:https://posterhouse.org/event/vilnius-nightlife-graphics-1992-2024-with
 END:VEVENT
 BEGIN:VEVENT
 UID:6d9ba1baa7649ca2@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270110T000000Z
 DTEND:20270110T030000Z
 SUMMARY:60 juno
@@ -2539,7 +1585,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:226079071413db7b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270110T033000Z
 DTEND:20270110T090000Z
 SUMMARY:hellotones "El Hijo de PueblaYork"
@@ -2548,8 +1594,19 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:bc980025a6528351@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Valtinho Anastácio
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/valtinho-anasta
+ cio-88/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/valtinho-anastacio-88/
+END:VEVENT
+BEGIN:VEVENT
 UID:2959f668d40288c5@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Met Costume Art: last day
@@ -2560,8 +1617,19 @@ URL:https://www.metmuseum.org/en/press-releases/costume-institute-spring-20
  26
 END:VEVENT
 BEGIN:VEVENT
+UID:922b52a9c8c05f3c@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:William Hill III Trio
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/william-hill-ii
+ i-trio-13/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/william-hill-iii-trio-13/
+END:VEVENT
+BEGIN:VEVENT
 UID:af7ed98e4a391147@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270111T220000Z
 DTEND:20270112T003000Z
 SUMMARY:Drawing From the Figure
@@ -2571,7 +1639,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:fc153ee5c048d965@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270111T223000Z
 DTEND:20270112T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -2583,7 +1651,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:879f9a0bcc2eee30@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270112T000000Z
 DTEND:20270112T031000Z
 SUMMARY:Future of Jazz Orchestra: Trumpet Titans-From Past to Present
@@ -2593,7 +1661,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ce28daa78b9f224@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270112T000000Z
 DTEND:20270112T031000Z
 SUMMARY:Future of Jazz Orchestra
@@ -2603,7 +1671,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:acf72fcd148f39bf@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270112T000000Z
 DTEND:20270112T020000Z
 SUMMARY:On the Town in Concert
@@ -2613,18 +1681,18 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:f793f1504f1e5777@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270112T000000Z
-DTEND:20270112T020000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:24d0313eae8c70f9@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Ava Preston
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/ava-preston/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/ava-preston/
 END:VEVENT
 BEGIN:VEVENT
 UID:687ad9678e4484b6@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270120
 SUMMARY:Winter Jazzfest
@@ -2635,7 +1703,7 @@ URL:https://www.winterjazzfest.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:da918784d5c2ec38@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270112T223000Z
 DTEND:20270113T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -2647,7 +1715,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:d9eff39e0f96b2d7@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270113T000000Z
 DTEND:20270113T031000Z
 SUMMARY:Ertegun Jazz Hall of Fame: Celebrating Nancy Wilson with Denise Thi
@@ -2658,7 +1726,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:cd0227ce21842980@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270113T000000Z
 DTEND:20270113T031000Z
 SUMMARY:Ertegun Hall of Fame: Celebrating Nancy Wilson with Denise Thimes\,
@@ -2669,7 +1737,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:8e37a3257fda3435@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:On the Town in Concert
@@ -2679,18 +1747,19 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:f8c2185562e1cfcf@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270113T000000Z
-DTEND:20270113T020000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:8baafda71ac360de@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Albert Rivera Quartet
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/albert-rivera-q
+ uartet-3/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/albert-rivera-quartet-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:df8a077e6c69ca0d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Patrick Cornelius & his Orchestra
@@ -2701,7 +1770,7 @@ URL:https://jazzgallery.org/calendar/patrick-cornelius-jan-13-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:22b7a6b2f644f29f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270113T233000Z
 DTEND:20270114T013000Z
 SUMMARY:Aimee Ng in Conversation with Kent Monkman
@@ -2711,7 +1780,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:a471f7fc73dfc1ec@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270114T000000Z
 DTEND:20270114T031000Z
 SUMMARY:Ertegun Jazz Hall of Fame: Celebrating Willie “The Lion” Smith 
@@ -2722,7 +1791,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:3028e85a45eee2ab@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270114T000000Z
 DTEND:20270114T031000Z
 SUMMARY:Ertegun Hall of Fame: Celebrating Willie “The Lion” Smith
@@ -2731,18 +1800,8 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
-UID:05a758bb823e36bc@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270114T000000Z
-DTEND:20270114T020000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:9e765ff277bd17bb@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270201
 SUMMARY:The Mushroom | Under The Radar
@@ -2752,8 +1811,19 @@ LOCATION:Building 110\, Governors Island\, New York\, NY
 URL:https://lmcc.net/events/the-mushroom-under-the-radar/
 END:VEVENT
 BEGIN:VEVENT
+UID:bf2c0a45f0953f10@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Axel Tosca’s Cuban Jam
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/axel-toscas-cub
+ an-jam-55/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/axel-toscas-cuban-jam-55/
+END:VEVENT
+BEGIN:VEVENT
 UID:431ea17ac3abbe59@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Phillip Golub Trio
@@ -2764,7 +1834,7 @@ URL:https://jazzgallery.org/calendar/phillip-golub-jan-14-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:741aa2393727504b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270114T180000Z
 DTEND:20270114T181500Z
 SUMMARY:Exhibition Talk | "From Bronze to Gold: Experiencing Sienese Art"
@@ -2774,7 +1844,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:c46f5f7de15cbce7@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270114T220000Z
 DTEND:20270114T230000Z
 SUMMARY:Docent Tour: Designed to Be Red
@@ -2785,7 +1855,7 @@ URL:https://posterhouse.org/event/docent-tour-designed-to-be-red-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:149f691e2bea79b1@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270114T230000Z
 DTEND:20270115T000000Z
 SUMMARY:Live at the Frick: Hisham Matar on Siena and the Imagination
@@ -2795,7 +1865,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:1cff87d2cb05d437@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270115T000000Z
 DTEND:20270115T013000Z
 SUMMARY:Eeppi Ursin | My Finnish Soul Vol. 2
@@ -2807,7 +1877,7 @@ URL:https://www.scandinaviahouse.org/event/eeppi-ursin-my-finnish-soul-vol-
 END:VEVENT
 BEGIN:VEVENT
 UID:d88c95c4e532303d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270115T000000Z
 DTEND:20270115T030000Z
 SUMMARY:Mayva (Album Release Show x Winter Prom)\, Whisper Doll\, Veronica
@@ -2817,7 +1887,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:47b959187aa2c932@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270115T003000Z
 DTEND:20270115T014000Z
 SUMMARY:The Louis Armstrong Educational Foundation SATCHMO™ and Lifetime 
@@ -2828,7 +1898,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:b64431953e0851d0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270115T030000Z
 DTEND:20270115T041000Z
 SUMMARY:Spilata Live!
@@ -2837,8 +1907,19 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
+UID:494d8a8cc76174e5@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Winter Jazzfest – Manhattan Marathon
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/winter-jazzfest
+ -manhattan-marathon/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/winter-jazzfest-manhattan-marathon/
+END:VEVENT
+BEGIN:VEVENT
 UID:f5757032a515b1af@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:A Celebration of TJG's New Steinway!
@@ -2850,7 +1931,7 @@ URL:https://jazzgallery.org/calendar/tjg-steinway-celebration-jan-15-16-202
 END:VEVENT
 BEGIN:VEVENT
 UID:f0000e7726c37bcd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270115T220000Z
 DTEND:20270116T010000Z
 SUMMARY:Rosette Show Ribbon Workshop with Craft Society
@@ -2862,7 +1943,7 @@ URL:https://posterhouse.org/event/rosette-show-ribbon-workshop-with-craft-s
 END:VEVENT
 BEGIN:VEVENT
 UID:512d7327a9846ff6@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270115T220000Z
 DTEND:20270115T230000Z
 SUMMARY:Visita Guiada en Español: Diseñados para ser Rojos
@@ -2874,7 +1955,7 @@ URL:https://posterhouse.org/event/visita-guiada-en-espanol-disenados-para-s
 END:VEVENT
 BEGIN:VEVENT
 UID:7103fc0553b2b5ea@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270116T000000Z
 DTEND:20270116T030000Z
 SUMMARY:boolymon\, Perubaby
@@ -2883,18 +1964,8 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
-UID:ebb895591795459b@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270116T000000Z
-DTEND:20270116T020000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:fde7233bb5c02397@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270116T003000Z
 DTEND:20270116T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -2905,7 +1976,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation/
 END:VEVENT
 BEGIN:VEVENT
 UID:510f7360da28be12@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270116T033000Z
 DTEND:20270116T080000Z
 SUMMARY:4 Year Anniversary - BIAS\, oomfcon
@@ -2914,8 +1985,19 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:01836dd110ca95ca@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:The Anthony Bolden Quartet
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/the-anthony-bol
+ den-quartet-3/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/the-anthony-bolden-quartet-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:8a55798f964bfbb4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270116T153000Z
 DTEND:20270116T170000Z
 SUMMARY:Poster Tots: Little Rockstars
@@ -2925,18 +2007,8 @@ LOCATION:Poster House
 URL:https://posterhouse.org/event/poster-tots-little-rockstars/
 END:VEVENT
 BEGIN:VEVENT
-UID:f95692dc544baa12@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270116T180000Z
-DTEND:20270116T200000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:7ac139c20bdb697c@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T000000Z
 DTEND:20270117T030000Z
 SUMMARY:Sam Burton
@@ -2946,7 +2018,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:004a8809e7f666b6@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T003000Z
 DTEND:20270117T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -2956,18 +2028,8 @@ LOCATION:St. Ann's Warehouse
 URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:aecc3d268451954d@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270117T010000Z
-DTEND:20270117T030000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:a25570c279fb08be@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T030000Z
 DTEND:20270117T080000Z
 SUMMARY:Out & Abt
@@ -2976,8 +2038,19 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:3e4473704828d426@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Valtinho Anastácio
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/valtinho-anasta
+ cio-89/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/valtinho-anastacio-89/
+END:VEVENT
+BEGIN:VEVENT
 UID:3e8ce1b14dcc80f8@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T150000Z
 DTEND:20270117T230000Z
 SUMMARY:Third Sunday Always Free
@@ -2988,7 +2061,7 @@ URL:https://posterhouse.org/event/third-sunday-always-free-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:4ac33a8c6e2dde76@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T153000Z
 DTEND:20270117T170000Z
 SUMMARY:Poster Kids: Sculpting Sound
@@ -2998,18 +2071,8 @@ LOCATION:Poster House
 URL:https://posterhouse.org/event/poster-kids-sculpting-sound/
 END:VEVENT
 BEGIN:VEVENT
-UID:10639522f4b3a0f2@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270117T200000Z
-DTEND:20270117T220000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:43bd8770dfaff5fd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T220000Z
 DTEND:20270117T231000Z
 SUMMARY:JALC Presents World on a String: The Swinging Songs of Broadway wit
@@ -3020,7 +2083,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:b349a2163187ef48@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T220000Z
 DTEND:20270118T000000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3031,7 +2094,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:a1c5560cc16e76b4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270117T220000Z
 DTEND:20270118T000000Z
 SUMMARY:Magos Herrera
@@ -3042,7 +2105,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:022bb4c37363cd5b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270118T003000Z
 DTEND:20270118T014000Z
 SUMMARY:Sean Mason Trio: State of the Art
@@ -3052,7 +2115,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:a011ba3a29bc3cb1@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270118T003000Z
 DTEND:20270118T023000Z
 SUMMARY:SongStudio: Young Artists Recital
@@ -3062,7 +2125,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:dcbb5ea6ae74ed5a@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270118T033000Z
 DTEND:20270118T080000Z
 SUMMARY:Y2QUÉ
@@ -3071,8 +2134,19 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:fde414e7be761b4d@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Summer Camargo Quartet
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/summer-camargo-
+ quartet-2/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/summer-camargo-quartet-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:033532b25a1536e3@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270118T223000Z
 DTEND:20270119T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -3084,7 +2158,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:93a035ec93e32475@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270119T000000Z
 DTEND:20270119T011000Z
 SUMMARY:Matthew Whitaker
@@ -3094,7 +2168,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:7ba4fd5dcd0ae8e2@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270119T020000Z
 DTEND:20270119T031000Z
 SUMMARY:Leon Foster Thomas
@@ -3103,8 +2177,31 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
+UID:93168fdcc05e1319@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Tawanda with the Gabriel Schillinger-Hyman Trio
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/tawanda-with-th
+ e-gabriel-schillinger-hyman-trio/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/tawanda-with-the-gabriel-schillinger-hyma
+ n-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:4f7e3f0b097c030b@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Vinyl Listening Series - Justin Brown & Vijay Iyer
+DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/vinyl-series
+ -jan-19-2027
+LOCATION:The Jazz Gallery
+URL:https://jazzgallery.org/calendar/vinyl-series-jan-19-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:9ef9308691147690@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270119T223000Z
 DTEND:20270120T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -3116,7 +2213,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:f16f3619348db04d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270120T000000Z
 DTEND:20270120T031000Z
 SUMMARY:Mark Sherman's Project 5
@@ -3126,7 +2223,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:cfae202667d61473@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270120T000000Z
 DTEND:20270120T030000Z
 SUMMARY:vax
@@ -3135,18 +2232,8 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
-UID:5afb354bcad25932@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270120T000000Z
-DTEND:20270120T020000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:7b8075a7212e541c@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270120T003000Z
 DTEND:20270120T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3157,7 +2244,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:c4cbce1c49abd6f0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270120T010000Z
 DTEND:20270120T030000Z
 SUMMARY:The Cleveland Orchestra
@@ -3167,8 +2254,19 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:68a34cf6628339dc@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Leslie Pintchik Trio
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/leslie-pintchik
+ -trio-3/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/leslie-pintchik-trio-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:d1396474a748328e@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Kofi Hunter & From The Underground
@@ -3179,7 +2277,7 @@ URL:https://jazzgallery.org/calendar/kofi-hunter-jan-20-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:a50ceb737cdd251c@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270120T223000Z
 DTEND:20270120T233000Z
 SUMMARY:Kent Monkman: Behind the Scenes with Aimee Ng
@@ -3189,7 +2287,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3b96d9007b50b2e0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T000000Z
 DTEND:20270121T020000Z
 SUMMARY:Sachal Vasandani with Special Guest Geoffrey Keezer
@@ -3199,7 +2297,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:bd7c2950deeacf38@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T000000Z
 DTEND:20270121T020000Z
 SUMMARY:Sachal Vasandani with Special Guest Geoffery Keezer
@@ -3208,18 +2306,8 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
-UID:2b035da4ae6f7a25@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270121T000000Z
-DTEND:20270121T020000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:1a41b85ddef6c856@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T003000Z
 DTEND:20270121T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3230,7 +2318,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ac2f03b61b233fd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T003000Z
 DTEND:20270121T023000Z
 SUMMARY:Yulianna Avdeeva\, Piano
@@ -3241,7 +2329,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:f4f676532ebbedda@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T010000Z
 DTEND:20270121T030000Z
 SUMMARY:The Cleveland Orchestra
@@ -3251,8 +2339,19 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:15d8d5e1ed84b387@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Axel Tosca’s Cuban Jam
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/axel-toscas-cub
+ an-jam-56/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/axel-toscas-cuban-jam-56/
+END:VEVENT
+BEGIN:VEVENT
 UID:f6c3f8dab9bc4b0e@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Uncommon Tones: Okura\, Newsome & Sanchez
@@ -3262,8 +2361,20 @@ LOCATION:The Jazz Gallery
 URL:https://jazzgallery.org/calendar/uncommon-tones-jan-21-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:04a6aba941cbcdd0@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270121T220000Z
+DTEND:20270121T230000Z
+SUMMARY:Docent Tour: Lefor-Openo and Postwar France
+DESCRIPTION:Cost: Free\nhttps://posterhouse.org/event/docent-tour-lefor-ope
+ no-and-postwar-france-3/
+LOCATION:Poster House
+URL:https://posterhouse.org/event/docent-tour-lefor-openo-and-postwar-franc
+ e-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:8e339bc4afb601fd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T220000Z
 DTEND:20270122T020000Z
 SUMMARY:Winter Show Opening Night Preview
@@ -3273,7 +2384,7 @@ URL:https://thewintershow.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:019bb19bd876fe5b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T230000Z
 DTEND:20270122T013000Z
 SUMMARY:Travels on the Edge
@@ -3284,7 +2395,7 @@ URL:https://www.explorers.org/calendar-of-events/travels-on-the-edge/
 END:VEVENT
 BEGIN:VEVENT
 UID:1b33db9a45ff1ea7@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270121T233000Z
 DTEND:20270122T013000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3295,7 +2406,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:f1333fdf75094100@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270122T003000Z
 DTEND:20270122T023000Z
 SUMMARY:The Amiable Beethoven with Per Tengstrand
@@ -3307,7 +2418,7 @@ URL:https://www.scandinaviahouse.org/event/the-amiable-beethoven-with-per-t
 END:VEVENT
 BEGIN:VEVENT
 UID:1c3948bf27cae57c@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270122T003000Z
 DTEND:20270122T023000Z
 SUMMARY:When Ravel Meets Gershwin in Manhattan
@@ -3317,7 +2428,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:5a4785b5359336ab@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270122T003000Z
 DTEND:20270122T023000Z
 SUMMARY:The Met Orchestra Chamber Ensemble
@@ -3327,18 +2438,19 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:f7037d28ab0af777@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270122T003000Z
-DTEND:20270122T023000Z
-SUMMARY:Met Orchestra Chamber Ensemble
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:ec7d87b5f0d5de56@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:The Abraham Burton Quartet
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/the-abraham-bur
+ ton-quartet-2/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/the-abraham-burton-quartet-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:888ce89a1b564043@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:David Gilmore's Gizmotronic
@@ -3348,8 +2460,20 @@ LOCATION:The Jazz Gallery
 URL:https://jazzgallery.org/calendar/david-gilmore-jan-22-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:38e4d7791d4aa222@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Must-See Week 2027: Art Chantry Sneak Peek
+DESCRIPTION:Cost: Not stated\nhttps://posterhouse.org/event/must-see-week-2
+ 027-art-chantry-sneak-peek/
+LOCATION:Poster House
+URL:https://posterhouse.org/event/must-see-week-2027-art-chantry-sneak-peek
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:a5e6bf608d9e4ea3@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270201
 SUMMARY:The Winter Show
@@ -3359,7 +2483,7 @@ URL:https://www.thewintershow.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9dd5bc3713224d5b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Met Opera student night: Tosca
@@ -3369,7 +2493,7 @@ URL:https://www.metopera.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:fef1b1b0356f3f56@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270122T230000Z
 DTEND:20270123T013000Z
 SUMMARY:Screening – Rhapsody on the Outlaw Ocean
@@ -3381,7 +2505,7 @@ URL:https://www.explorers.org/calendar-of-events/screening-rhapsody-on-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:0c1a23881c643794@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270123T000000Z
 DTEND:20270123T020000Z
 SUMMARY:Walter Blanding Quartet: Moonlight Melodies
@@ -3390,18 +2514,28 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
-UID:f939eba2ef4dfb1d@nyc-culture
-DTSTAMP:20261211T025856Z
+UID:200322e8368042bc@nyc-culture
+DTSTAMP:20261215T071423Z
 DTSTART:20270123T000000Z
-DTEND:20270123T020000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+DTEND:20270123T033000Z
+SUMMARY:Shabazz Palaces
+DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
+LOCATION:Elsewhere
+URL:https://www.elsewhere.club/
+END:VEVENT
+BEGIN:VEVENT
+UID:b29a9b040cc15228@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270123T000000Z
+DTEND:20270123T030000Z
+SUMMARY:Cooper Moore\, Laura Elliott\, Globe
+DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
+LOCATION:Elsewhere
+URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:221f78afadb94db7@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270123T003000Z
 DTEND:20270123T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3412,7 +2546,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:d6eb0c879a0fa1af@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270123T020000Z
 DTEND:20270123T090000Z
 SUMMARY:Laylit
@@ -3421,8 +2555,19 @@ LOCATION:Elsewhere
 URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
+UID:b21a02d2062ac039@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:The Abraham Burton Quartet
+DESCRIPTION:Cost: Not stated\nhttps://www.zincbar.com/event/the-abraham-bur
+ ton-quartet-3/
+LOCATION:Zinc Bar
+URL:https://www.zincbar.com/event/the-abraham-burton-quartet-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:a93c475d93136aa8@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Arta Jēkabsone - Dziesmu Kamoliņš/Garland of Songs Album Release
@@ -3434,7 +2579,7 @@ URL:https://jazzgallery.org/calendar/arta-jekabsone-jan-23-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:31baf2d532a2762f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270123T170000Z
 DTEND:20270123T171500Z
 SUMMARY:Exhibition Talk | "Whistler & The Thames"
@@ -3443,18 +2588,30 @@ LOCATION:1 E 70th St\, New York\, NY
 URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
-UID:7bee9d30a1fb5100@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270123T180000Z
-DTEND:20270123T200000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:6c7e1641462d585c@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270123T233000Z
+DTEND:20270124T010000Z
+SUMMARY:Indigenous Women in Art\, Design\, & Public Messaging
+DESCRIPTION:Cost: Free – &#036\;10.00\nhttps://posterhouse.org/event/indi
+ genous-women-in-art-design-public-messaging/
+LOCATION:Poster House
+URL:https://posterhouse.org/event/indigenous-women-in-art-design-public-mes
+ saging/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7f8500e6ca3427d@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270124T000000Z
+DTEND:20270124T033000Z
+SUMMARY:WHO'S DANCING? No-Phones Live Funk and Disco Dance Party
+DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
+LOCATION:Elsewhere
+URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:8a11fc048b86c7e2@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270124T000000Z
 DTEND:20270124T033000Z
 SUMMARY:Who's Dancing? X&ND\, The Ruckus\, My Mom is Here
@@ -3464,7 +2621,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:ce7910d524b453e5@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270124T003000Z
 DTEND:20270124T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3474,28 +2631,8 @@ LOCATION:St. Ann's Warehouse
 URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-8/
 END:VEVENT
 BEGIN:VEVENT
-UID:84967ed5e00fe941@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270124T010000Z
-DTEND:20270124T030000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:f67a213c26d97e12@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270124T200000Z
-DTEND:20270124T220000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:e94ffc684f320d3b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270124T220000Z
 DTEND:20270125T000000Z
 SUMMARY:Jay Campbell\, Cello\; Geneva Lewis\, Violin\; Jonathan Cohen\, Har
@@ -3506,7 +2643,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3559f9cb225567c5@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270124T220000Z
 DTEND:20270125T000000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3516,8 +2653,20 @@ LOCATION:St. Ann's Warehouse
 URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-9/
 END:VEVENT
 BEGIN:VEVENT
+UID:440008c62fed2f1c@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270125T160000Z
+DTEND:20270125T173000Z
+SUMMARY:In-Person Vibrant Verbal Description Tour: Designed to Be Red
+DESCRIPTION:Cost: Not stated\nhttps://posterhouse.org/event/in-person-vibra
+ nt-verbal-description-tour-designed-to-be-red-2/
+LOCATION:Poster House
+URL:https://posterhouse.org/event/in-person-vibrant-verbal-description-tour
+ -designed-to-be-red-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:b67a94b97092f0aa@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270125T223000Z
 DTEND:20270126T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -3529,7 +2678,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:13fb586faa460e6f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270126T000000Z
 DTEND:20270126T031000Z
 SUMMARY:Ertegun Hall of Fame: Celebrating Hazel Scott
@@ -3539,7 +2688,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:288e00ff7cb0857a@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Whitney Art Party (projected date)
@@ -3549,7 +2698,7 @@ URL:https://whitney.org/ArtParty
 END:VEVENT
 BEGIN:VEVENT
 UID:47a94c98f39c4525@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270126T223000Z
 DTEND:20270127T003000Z
 SUMMARY:Vince Giordano & The Nighthawks
@@ -3561,7 +2710,7 @@ URL:https://www.birdlandjazz.com/tm-event/vince-giordano-and-the-nighthawks
 END:VEVENT
 BEGIN:VEVENT
 UID:e433f050015e2b1f@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270127T000000Z
 DTEND:20270127T031000Z
 SUMMARY:Jihye Lee Orchestra
@@ -3571,7 +2720,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:06a3d6af7c78f08d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270127T003000Z
 DTEND:20270127T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3582,18 +2731,8 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-10
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:bd42856eaa7cd8c6@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270127T003000Z
-DTEND:20270127T023000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:297045ac986b38cf@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Jochen Rueckert New Quartet
@@ -3604,7 +2743,7 @@ URL:https://jazzgallery.org/calendar/jochen-reuckert-jan-27-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:0b6cae1eb9e1cca6@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:For Our Fathers
@@ -3614,7 +2753,7 @@ URL:https://acfny.org/event/for-our-fathers/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4ce116e336ead37@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270128T000000Z
 DTEND:20270128T031000Z
 SUMMARY:Anderson Brothers Play Early Ellington
@@ -3624,7 +2763,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:58a89157b577e913@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270128T003000Z
 DTEND:20270128T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3636,7 +2775,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-11
 END:VEVENT
 BEGIN:VEVENT
 UID:6d06fa97fac12f04@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270128T003000Z
 DTEND:20270128T023000Z
 SUMMARY:Lukas Sternath\, Piano
@@ -3646,18 +2785,19 @@ LOCATION:881 Seventh Ave\, New York\, NY
 URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:c99c69e8193f4857@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270128T003000Z
-DTEND:20270128T023000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
+UID:1a9d084c01c5241b@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:TKO "Vol.2" Album Release
+DESCRIPTION:Cost: Not stated\nhttps://jazzgallery.org/calendar/tko-jan-28-2
+ 027
+LOCATION:The Jazz Gallery
+URL:https://jazzgallery.org/calendar/tko-jan-28-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:e921dfffd63f6c01@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270128T180000Z
 DTEND:20270128T181500Z
 SUMMARY:Exhibition Talk | "Whistler & The Thames"
@@ -3667,7 +2807,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:cfbe40441ae7f406@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270128T230000Z
 DTEND:20270129T000000Z
 SUMMARY:The Alex Gordon Lecture in the History of Art |Drawing in the World
@@ -3678,7 +2818,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:2bc902a4d253d715@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270128T230000Z
 DTEND:20270129T000000Z
 SUMMARY:Alex Gordon Lecture in the History of Art |Drawing in the World: Th
@@ -3689,7 +2829,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:40b1405cef9c4e9a@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270128T230000Z
 DTEND:20270129T020000Z
 SUMMARY:Winter Show Young Collectors Night
@@ -3698,8 +2838,18 @@ LOCATION:643 Park Ave\, New York\, NY
 URL:https://thewintershow.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:e1ab88aa410ec02f@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270128T233000Z
+DTEND:20270129T010000Z
+SUMMARY:Diego Marcon and Jamian Juliano-Villani in Conversation
+DESCRIPTION:Cost: Not stated\nhttps://www.newmuseum.org/event/01-28-2027/
+LOCATION:New Museum
+URL:https://www.newmuseum.org/event/01-28-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:51f95f672d9e3c0c@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270129T000000Z
 DTEND:20270129T020000Z
 SUMMARY:James Carter\, Cyrus Chestnut\, Reginald Veal\, Ali Jackson
@@ -3709,7 +2859,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:148b6a0af32c3665@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270129T003000Z
 DTEND:20270129T020000Z
 SUMMARY:Keyboard Conversations® | Immortal Nordic Masters: Grieg and Brahm
@@ -3722,7 +2872,7 @@ URL:https://www.scandinaviahouse.org/event/keyboard-conversations-immortal-
 END:VEVENT
 BEGIN:VEVENT
 UID:7996881344f03cd7@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270129T003000Z
 DTEND:20270129T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3734,7 +2884,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-12
 END:VEVENT
 BEGIN:VEVENT
 UID:26f2defc3e4e0eb4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270129T003000Z
 DTEND:20270129T023000Z
 SUMMARY:Decoda
@@ -3745,7 +2895,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:25e3f68b28de5fec@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270129T230000Z
 DTEND:20270130T001500Z
 SUMMARY:Art Dialogues: Johannes Vermeer and "Kent Monkman: Officer and Laug
@@ -3756,7 +2906,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:5c27c252aa30bea0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270130T003000Z
 DTEND:20270130T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3768,7 +2918,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-13
 END:VEVENT
 BEGIN:VEVENT
 UID:42b764f40d9504ce@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270130T003000Z
 DTEND:20270130T023000Z
 SUMMARY:Krannert Center for the Performing Arts 1-29-27
@@ -3779,28 +2929,8 @@ URL:https://markmorrisdancegroup.org/event/krannert-center-for-the-performi
  ng-arts-1-29-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:e6f0fe134cb91182@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270130T003000Z
-DTEND:20270130T023000Z
-SUMMARY:Otello
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:266ae8c945338f14@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270130T180000Z
-DTEND:20270130T200000Z
-SUMMARY:Met Encore La Fanciulla Del West Puccini
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:f68b9b268552f6d9@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270131T003000Z
 DTEND:20270131T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3811,18 +2941,8 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-14
  /
 END:VEVENT
 BEGIN:VEVENT
-UID:4f1285bdd1225c17@nyc-culture
-DTSTAMP:20261211T025856Z
-DTSTART:20270131T010000Z
-DTEND:20270131T030000Z
-SUMMARY:Tosca
-DESCRIPTION:Cost: Not stated\nhttps://www.metopera.org/calendar/
-LOCATION:30 Lincoln Center Plaza\, New York\, NY
-URL:https://www.metopera.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:6384d0e82fdc1e1d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270131T190000Z
 DTEND:20270131T210000Z
 SUMMARY:Philip Glass: The 90th Birthday Concert
@@ -3833,7 +2953,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:bb3e5ac5c017d71d@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270131T220000Z
 DTEND:20270201T000000Z
 SUMMARY:Isidore Quartet\; Conrad Tao\, Piano
@@ -3843,7 +2963,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:316872f4f81f27fd@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270131T220000Z
 DTEND:20270201T000000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3855,7 +2975,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-15
 END:VEVENT
 BEGIN:VEVENT
 UID:499369668d060224@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270202T000000Z
 DTEND:20270202T031000Z
 SUMMARY:Ted Nash Big Band
@@ -3865,7 +2985,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:f8e37a616038faaa@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270207
 SUMMARY:Organ Music: Stefan Donner in New York
@@ -3875,7 +2995,7 @@ URL:https://acfny.org/event/donner-in-new-york/
 END:VEVENT
 BEGIN:VEVENT
 UID:f5178370de9802d9@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270203T000000Z
 DTEND:20270203T031000Z
 SUMMARY:Bluesday: Dave Stryker Trio
@@ -3885,7 +3005,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:7e74f15f1c6a6ed9@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270203T003000Z
 DTEND:20270203T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3897,7 +3017,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-16
 END:VEVENT
 BEGIN:VEVENT
 UID:873640c8253b3788@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270203T003000Z
 DTEND:20270203T023000Z
 SUMMARY:The Philadelphia Orchestra
@@ -3908,7 +3028,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:739c5ff5316c2162@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270203T230000Z
 DTEND:20270204T000000Z
 SUMMARY:Inventing Alessandro de’ Medici: The Image of the First Duke of F
@@ -3919,7 +3039,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:afb2884fb0d39353@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270204T000000Z
 DTEND:20270204T031000Z
 SUMMARY:Antonio Hart Quartet
@@ -3929,7 +3049,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:418dcb6e2fc6998a@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270204T003000Z
 DTEND:20270204T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3941,7 +3061,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-17
 END:VEVENT
 BEGIN:VEVENT
 UID:21614380661d9f2e@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270213
 SUMMARY:NYFW Fall/Winter 2027
@@ -3952,7 +3072,7 @@ URL:https://fashioncalendar.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:db55ff722373578b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270204T180000Z
 DTEND:20270204T190000Z
 SUMMARY:Juilliard415
@@ -3962,7 +3082,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:9f90e253928997c4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270205T000000Z
 DTEND:20270205T031000Z
 SUMMARY:Don’t Fence Me In: A Celebration of Cole Porter
@@ -3971,8 +3091,18 @@ LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
+UID:e50eaa0776a8d764@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270205T000000Z
+DTEND:20270205T030000Z
+SUMMARY:Rorey (Single Release Show)\, Rlyblonde
+DESCRIPTION:Cost: Not stated\nhttps://www.elsewhere.club/
+LOCATION:Elsewhere
+URL:https://www.elsewhere.club/
+END:VEVENT
+BEGIN:VEVENT
 UID:8a2b284689142e21@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270205T003000Z
 DTEND:20270205T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -3984,7 +3114,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-18
 END:VEVENT
 BEGIN:VEVENT
 UID:159c277b1ec59166@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270205T003000Z
 DTEND:20270205T023000Z
 SUMMARY:Junction Trio
@@ -3995,7 +3125,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:2668bd98df966c16@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270205T010000Z
 DTEND:20270205T030000Z
 SUMMARY:Brooklyn Academy of Music 2-4-2027
@@ -4007,7 +3137,7 @@ URL:https://markmorrisdancegroup.org/event/brooklyn-academy-of-music-2-4-20
 END:VEVENT
 BEGIN:VEVENT
 UID:257788f47d8d59a6@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270205T010000Z
 DTEND:20270205T030000Z
 SUMMARY:The Met Orchestra
@@ -4018,7 +3148,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:9df7afa938dd44c4@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270205T223000Z
 DTEND:20270206T020000Z
 SUMMARY:Louis Vuitton First Fridays
@@ -4028,7 +3158,7 @@ URL:https://www.frick.org/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:c2359db60ff2f598@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270206T000000Z
 DTEND:20270206T020000Z
 SUMMARY:Charlie Sepulveda & The Turnaround
@@ -4038,7 +3168,7 @@ URL:https://www.jazz.org/dizzys/
 END:VEVENT
 BEGIN:VEVENT
 UID:908609d1eaee8b91@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270206T003000Z
 DTEND:20270206T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -4050,7 +3180,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-19
 END:VEVENT
 BEGIN:VEVENT
 UID:b048149bfcb75f8a@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270206T003000Z
 DTEND:20270206T023000Z
 SUMMARY:Caroline Shaw / Attacca Quartet
@@ -4061,7 +3191,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:8c7aa7dfdb3a0e2b@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270206T010000Z
 DTEND:20270206T030000Z
 SUMMARY:The New York Pops
@@ -4071,7 +3201,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:9e3e897eb56901cc@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Craig Taborn trio
@@ -4082,8 +3212,18 @@ URL:https://www.millertheatre.com/about/press/miller-theatre-announces-the-
  2026-27-season
 END:VEVENT
 BEGIN:VEVENT
+UID:368a9cb38fb4e968@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270206T170000Z
+DTEND:20270206T171500Z
+SUMMARY:Exhibition Talk | "Whistler & The Thames"
+DESCRIPTION:Cost: Not stated\nhttps://www.frick.org/calendar
+LOCATION:1 E 70th St\, New York\, NY
+URL:https://www.frick.org/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:6a78d3ef3aa00a60@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270207T000000Z
 DTEND:20270207T033000Z
 SUMMARY:Tara Clerkin Trio
@@ -4093,7 +3233,7 @@ URL:https://www.elsewhere.club/
 END:VEVENT
 BEGIN:VEVENT
 UID:9af4cfecba11c249@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270207T003000Z
 DTEND:20270207T023000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -4105,7 +3245,7 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-20
 END:VEVENT
 BEGIN:VEVENT
 UID:60a0dca38a4d1cf0@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270207T010000Z
 DTEND:20270207T030000Z
 SUMMARY:Mitsuko Uchida\, Piano
@@ -4116,7 +3256,7 @@ URL:https://www.carnegiehall.org/events
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa1f7a4373cff43@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270207T220000Z
 DTEND:20270208T000000Z
 SUMMARY:LSD (…just the high points…) Renovation
@@ -4128,12 +3268,188 @@ URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-21
 END:VEVENT
 BEGIN:VEVENT
 UID:f023a14aecccd3bb@nyc-culture
-DTSTAMP:20261211T025856Z
+DTSTAMP:20261215T071423Z
 DTSTART:20270209T000000Z
 DTEND:20270209T031000Z
 SUMMARY:Trombocalist Big Band
 DESCRIPTION:Cost: $24\nhttps://www.jazz.org/dizzys/
 LOCATION:Broadway at 60th Street\, New York
 URL:https://www.jazz.org/dizzys/
+END:VEVENT
+BEGIN:VEVENT
+UID:2857861a8a2e455a@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270210T000000Z
+DTEND:20270210T031000Z
+SUMMARY:Fat Tuesday with Alphonso Horne and the Gotham Kings
+DESCRIPTION:Cost: $24\nhttps://www.jazz.org/dizzys/
+LOCATION:Broadway at 60th Street\, New York
+URL:https://www.jazz.org/dizzys/
+END:VEVENT
+BEGIN:VEVENT
+UID:6001bb164927e4a2@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270210T003000Z
+DTEND:20270210T023000Z
+SUMMARY:LSD (…just the high points…) Renovation
+DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/lsd-just-the
+ -high-points-renovation-22/
+LOCATION:St. Ann's Warehouse
+URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-22
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:5f60159acfe363ae@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270210T003000Z
+DTEND:20270210T023000Z
+SUMMARY:Gabriel Kahane: Every love song is a protest
+DESCRIPTION:Cost: Not stated\nhttps://www.carnegiehall.org/events
+LOCATION:881 Seventh Ave\, New York\, NY
+URL:https://www.carnegiehall.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:2022b30489184e73@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270211T000000Z
+DTEND:20270211T031000Z
+SUMMARY:Ben Markley Big Band
+DESCRIPTION:Cost: $24\nhttps://www.jazz.org/dizzys/
+LOCATION:Broadway at 60th Street\, New York
+URL:https://www.jazz.org/dizzys/
+END:VEVENT
+BEGIN:VEVENT
+UID:2683c78bf15cf70e@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270211T003000Z
+DTEND:20270211T023000Z
+SUMMARY:LSD (…just the high points…) Renovation
+DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/lsd-just-the
+ -high-points-renovation-23/
+LOCATION:St. Ann's Warehouse
+URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-23
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:808b2b0c1b6de202@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270211T003000Z
+DTEND:20270211T023000Z
+SUMMARY:Juilliard at Zankel Hall
+DESCRIPTION:Caroline SHAW The Holdfast + 2 more\nCost: Not stated\nhttps://
+ www.carnegiehall.org/events
+LOCATION:881 Seventh Ave\, New York\, NY
+URL:https://www.carnegiehall.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:b62b2a398996c0e6@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Porcelain | Austrian Jazz Trio doubleMe3
+DESCRIPTION:Cost: Not stated\nhttps://acfny.org/event/porcelain-doubleme3/
+LOCATION:Austrian Cultural Forum
+URL:https://acfny.org/event/porcelain-doubleme3/
+END:VEVENT
+BEGIN:VEVENT
+UID:02256fd97c2552c1@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270211T230000Z
+DTEND:20270212T013000Z
+SUMMARY:Into the Tsangpo Gorge
+DESCRIPTION:Cost: Not stated\nhttps://www.explorers.org/calendar-of-events/
+ into-the-tsangpo-gorge/
+LOCATION:The Explorers Club
+URL:https://www.explorers.org/calendar-of-events/into-the-tsangpo-gorge/
+END:VEVENT
+BEGIN:VEVENT
+UID:13cbdbacb6d3eeae@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270212T000000Z
+DTEND:20270212T020000Z
+SUMMARY:Veronica Swift: Love Inside Out
+DESCRIPTION:Cost: $24\nhttps://www.jazz.org/dizzys/
+LOCATION:Broadway at 60th Street\, New York
+URL:https://www.jazz.org/dizzys/
+END:VEVENT
+BEGIN:VEVENT
+UID:a874cbee62e91d1c@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270212T003000Z
+DTEND:20270212T023000Z
+SUMMARY:LSD (…just the high points…) Renovation
+DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/lsd-just-the
+ -high-points-renovation-24/
+LOCATION:St. Ann's Warehouse
+URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-24
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:7c53f4e64b559e4c@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270212T003000Z
+DTEND:20270212T023000Z
+SUMMARY:Danish String Quartet
+DESCRIPTION:Mozart Divertimento in D Major\, K. 136 + 1 more\nCost: Not sta
+ ted\nhttps://www.carnegiehall.org/events
+LOCATION:881 Seventh Ave\, New York\, NY
+URL:https://www.carnegiehall.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:f964e1d4c03262bc@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270212T010000Z
+DTEND:20270212T030000Z
+SUMMARY:Orchestra of St. Luke’s
+DESCRIPTION:Schubert Mass No. 2 in G Major\, D. 167 + 1 more\nCost: Not sta
+ ted\nhttps://www.carnegiehall.org/events
+LOCATION:881 Seventh Ave\, New York\, NY
+URL:https://www.carnegiehall.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:56b6c04ae9d0c0dc@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270212T233000Z
+DTEND:20270213T013000Z
+SUMMARY:Kinan Azmeh
+DESCRIPTION:Well-Being Concert\nCost: Not stated\nhttps://www.carnegiehall.
+ org/events
+LOCATION:881 Seventh Ave\, New York\, NY
+URL:https://www.carnegiehall.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:32bd5a8a74edeee9@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270213T003000Z
+DTEND:20270213T023000Z
+SUMMARY:LSD (…just the high points…) Renovation
+DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/lsd-just-the
+ -high-points-renovation-25/
+LOCATION:St. Ann's Warehouse
+URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-25
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:58263d4903fb8e9b@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270213T220000Z
+DTEND:20270214T000000Z
+SUMMARY:Rumbo Tumba
+DESCRIPTION:Well-Being Concert\nCost: Not stated\nhttps://www.carnegiehall.
+ org/events
+LOCATION:881 Seventh Ave\, New York\, NY
+URL:https://www.carnegiehall.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:11ea25879e74824e@nyc-culture
+DTSTAMP:20261215T071423Z
+DTSTART:20270214T003000Z
+DTEND:20270214T023000Z
+SUMMARY:LSD (…just the high points…) Renovation
+DESCRIPTION:Cost: Not stated\nhttps://stannswarehouse.org/show/lsd-just-the
+ -high-points-renovation-26/
+LOCATION:St. Ann's Warehouse
+URL:https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-26
+ /
 END:VEVENT
 END:VCALENDAR
